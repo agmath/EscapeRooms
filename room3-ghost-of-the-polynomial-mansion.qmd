@@ -1,0 +1,68 @@
+---
+title: "The Ghost of the Polynomial Mansion"
+subtitle: "MAT142 Retake Escape Room · Exam III"
+format:
+  html:
+    css: escape-room.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="mansion" data-hash="c94b98f609241fd9bbc1c646586af456746d334a71087066c77e00e9004db134"}
+
+*The mansion's ghosts will only leave once their zeros, holes, and asymptotes are properly accounted for. Find each one, and the ghosts will vanish.*
+
+::: {.lock}
+### Lock 1: The Haunted Zeros
+
+Consider the polynomial below. List each root along with its multiplicity.
+
+$$q(x) = (x + 1)^2 (x - 4)^3 (x + 6)$$
+
+*Lock digit: the multiplicity of the root at $x = 4$.*
+:::
+
+::: {.lock}
+### Lock 2: The Remainder Séance
+
+Use synthetic division to find the remainder when $x^3 + 2x^2 - 5x + 1$ is divided by $x + 1$.
+
+*Lock digit: the remainder.*
+:::
+
+::: {.lock}
+### Lock 3: The Hole in the Floor
+
+Let $t(x) = \dfrac{x^2 - 4x}{x^2 - 16}$. Factor the numerator and denominator, and identify the hole in the graph of $t(x)$.
+
+*Lock digit: the $x$-coordinate of the hole.*
+:::
+
+::: {.lock}
+### Lock 4: The Vanishing Equation
+
+Solve the rational equation below. Check your solution(s) against the domain and explain why any extraneous solutions are rejected.
+
+$$\frac{x + 2}{x - 1} = \frac{5}{x - 1}$$
+
+*Lock digit: the solution.*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock digits, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 digit">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+:::

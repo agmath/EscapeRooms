@@ -1,0 +1,77 @@
+---
+title: "The Function Factory"
+subtitle: "MAT142 Retake Escape Room · Exam I"
+format:
+  html:
+    css: escape-room.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="factory" data-hash="314c8125db7e2d4c4c5da84889177cf47faa40c9e59374a45007134c29de54f8"}
+
+*The Function Factory has gone haywire. Every machine accepts inputs and spits out outputs, but nobody can tell which machines are proper functions. Crack the locks to restart the assembly line.*
+
+::: {.lock}
+### Lock 1: The Inspector's Test
+
+A relation is a function when every input has exactly one output. For each relation below, decide whether it is a function and justify your answer.
+
+- (a) $x^2 + y^2 = 16$
+- (b) $y = |x - 3|$
+- (c) $x = y^2 - 1$
+- (d) $y = x^3 - 2x$
+
+*Lock digit: the number of relations among (a) through (d) that are functions.*
+:::
+
+::: {.lock}
+### Lock 2: The Undefined Machine
+
+Let $k(x) = \dfrac{x + 2}{(x - 1)(x + 4)}$. Check each input in the list $\{-4, -2, 0, 1, 2\}$ and determine which inputs make $k(x)$ undefined, explaining why.
+
+*Lock digit: the number of inputs in the list for which $k(x)$ is undefined.*
+:::
+
+::: {.lock}
+### Lock 3: Simplify the Gears
+
+Simplify the expression below as much as possible, assuming $x \neq \pm 4$.
+
+$$\frac{x^2 + 2x - 8}{x^2 - 16}$$
+
+Write your answer in the form $\dfrac{x - a}{x - b}$.
+
+*Lock digit: $a + b$.*
+:::
+
+::: {.lock}
+### Lock 4: The Difference Machine
+
+Let $f(x) = 3x^2 - x + 1$. Simplify the difference quotient completely:
+
+$$\frac{f(x + h) - f(x)}{h}$$
+
+Then evaluate your simplified expression at $x = 2$ and $h = 1$.
+
+*Lock digit: the ones digit of your result.*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock digits, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 digit">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+:::

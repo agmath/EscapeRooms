@@ -1,0 +1,79 @@
+<script>
+(function () {
+  const room = document.getElementById('room');
+  if (!room || !room.dataset.hash) return;
+
+  const hash = room.dataset.hash;
+  const vault = room.querySelector('#vault');
+  const inputs = Array.from(room.querySelectorAll('.digit-input'));
+  const btn = room.querySelector('#try');
+  const msg = room.querySelector('#msg');
+  const confetti = room.querySelector('#confetti');
+
+  // Auto-advance between digit boxes, and allow Backspace to move back.
+  inputs.forEach((inp, i) => {
+    inp.addEventListener('input', () => {
+      inp.value = inp.value.replace(/\D/g, '').slice(-1);
+      if (inp.value && inputs[i + 1]) inputs[i + 1].focus();
+    });
+    inp.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') check();
+      if (e.key === 'Backspace' && !inp.value && inputs[i - 1]) inputs[i - 1].focus();
+    });
+  });
+  btn.addEventListener('click', check);
+
+  async function sha256(text) {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+    return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+  }
+
+  async function check() {
+    const code = inputs.map(i => i.value).join('');
+    if (code.length < 4) {
+      msg.textContent = 'Enter all four digits first.';
+      return;
+    }
+    if (!window.crypto || !crypto.subtle) {
+      msg.textContent = 'This browser cannot check the vault. Try a current browser on the course site.';
+      return;
+    }
+    const h = await sha256(code);
+    if (h === hash) {
+      unlockRoom();
+    } else {
+      jam();
+    }
+  }
+
+  function jam() {
+    vault.classList.remove('jam');
+    void vault.offsetWidth; // restart the shake animation
+    vault.classList.add('jam');
+    msg.style.color = '#ff6b6b';
+    msg.textContent = 'Clunk! The vault stays locked. Recheck your lock answers.';
+  }
+
+  function unlockRoom() {
+    room.classList.add('escaped');
+    msg.style.color = '#06d6a0';
+    msg.textContent = 'You escaped! Submit your four-digit exit code to your instructor.';
+    btn.disabled = true;
+    burst();
+  }
+
+  function burst() {
+    if (!confetti) return;
+    const colors = ['#ffb703', '#06d6a0', '#ef476f', '#4cc9f0', '#c77dff', '#ff8a00'];
+    for (let i = 0; i < 90; i++) {
+      const s = document.createElement('span');
+      s.style.left = Math.random() * 100 + 'vw';
+      s.style.background = colors[i % colors.length];
+      s.style.animationDelay = Math.random() * 1.2 + 's';
+      s.style.transform = 'rotate(' + Math.random() * 360 + 'deg)';
+      confetti.appendChild(s);
+    }
+    setTimeout(() => { confetti.innerHTML = ''; }, 6000);
+  }
+})();
+</script>

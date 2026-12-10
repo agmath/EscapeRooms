@@ -1,0 +1,68 @@
+---
+title: "Observatory Blackout"
+subtitle: "MAT142 Retake Escape Room · Exam IV"
+format:
+  html:
+    css: escape-room.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="observatory" data-hash="21445af8f7acc5de30b16b435e488cca8c824c41c178fa56d4bc6fec55d98bf6"}
+
+*The observatory has lost power, and the stars won't align until the exponents, logarithms, and triangles are solved.*
+
+::: {.lock}
+### Lock 1: Exponent Constellation
+
+Solve the exponential equation below by writing both sides as powers of the same base.
+
+$$3^{x - 1} = 27$$
+
+*Lock digit: the value of $x$.*
+:::
+
+::: {.lock}
+### Lock 2: Logarithmic Orbit
+
+Solve the logarithmic equation below. Use the properties of logarithms to combine the terms, then check every candidate solution against the domain.
+
+$$\log_4(x) + \log_4(x - 6) = 2$$
+
+*Lock digit: the valid solution.*
+:::
+
+::: {.lock}
+### Lock 3: Unit Circle Compass
+
+Evaluate $\tan\left(\dfrac{5\pi}{4}\right)$ using the unit circle.
+
+*Lock digit: the value of the tangent.*
+:::
+
+::: {.lock}
+### Lock 4: Right Triangle Rescue
+
+A right triangle has hypotenuse $c = 12$ and angle $A = 30^\circ$. Find the leg $a$, which is opposite angle $A$.
+
+*Lock digit: the length of $a$.*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock digits, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 digit">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+:::

@@ -1,0 +1,68 @@
+---
+title: "Lighthouse Rescue"
+subtitle: "MAT142 Retake Escape Room · Exam II"
+format:
+  html:
+    css: escape-room.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="lighthouse" data-hash="d9eb1c864cfaa8b6deef076edd37d9fe3403212dfae3d243947419118e4a06f2"}
+
+*A storm has knocked out the lighthouse lenses. Only the right lines and the right parabolas can guide the ships home.*
+
+::: {.lock}
+### Lock 1: Beacon Slope
+
+Find the slope of the line passing through $(2, 1)$ and $(6, 9)$.
+
+*Lock digit: the slope.*
+:::
+
+::: {.lock}
+### Lock 2: Balanced Scales
+
+Solve the linear equation below, showing each step.
+
+$$4(x - 3) + 7 = 2x + 5$$
+
+*Lock digit: the value of $x$.*
+:::
+
+::: {.lock}
+### Lock 3: Crossed Paths
+
+Solve the quadratic equation below, showing how you find both roots.
+
+$$x^2 + x - 12 = 0$$
+
+*Lock digit: the larger of the two roots.*
+:::
+
+::: {.lock}
+### Lock 4: Parabola Peak
+
+Let $f(x) = 2x^2 - 8x + 9$. Find the vertex of $f(x)$ using the vertex formula, then confirm your answer by evaluating $f$ at the vertex's $x$-coordinate.
+
+*Lock digit: the $y$-coordinate of the vertex.*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock digits, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 digit">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 digit">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+:::
