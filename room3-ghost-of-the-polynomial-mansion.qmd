@@ -25,7 +25,7 @@ $$q(x) = (x + 1)^2 (x - 4)^3 (x + 6)$$
 ::: {.lock}
 ### Lock 2: The Remainder Séance
 
-Use synthetic division to find the remainder when $x^3 + 2x^2 - 5x + 1$ is divided by $x + 1$.
+Use polynomial long division to find the remainder when $x^3 + 2x^2 - 5x + 1$ is divided by $x + 1$.
 
 *Lock digit: the remainder.*
 :::
