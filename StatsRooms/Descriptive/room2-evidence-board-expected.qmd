@@ -1,0 +1,99 @@
+---
+title: "Evidence Board 2: The Outlier"
+subtitle: "Descriptive Statistics · Level 2 (Expected)"
+format:
+  html:
+    css: ../../escape-room.css
+    include-after-body: ../../escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="board" data-code="1439" data-gate="5469"}
+
+```{=html}
+<section id="gate" class="gate-box">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Sealed Door</h2>
+  <p>This case file is sealed. Enter the exit code you earned in the previous room.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+  </div>
+  <button id="gate-btn" type="button">Open the door</button>
+  <p id="gate-msg" aria-live="polite"></p>
+</section>
+```
+
+::: {.intro}
+Dana's file for last month has nine loan amounts, in thousands of dollars:
+
+$$4,\quad 5,\quad 5,\quad 6,\quad 7,\quad 8,\quad 8,\quad 9,\quad 30$$
+
+Everyone on the audit team says the average is "about normal." Pin down what is actually going on.
+:::
+
+::: {.lock}
+### Lock 1: The Suspicious Entry
+
+Using the nine loan amounts above, split the data at the median, find the first and third quartiles, and compute the interquartile range (IQR). Then apply the 1.5 × IQR rule: a value is an outlier if it lies more than $1.5 \times \text{IQR}$ above the third quartile or below the first quartile.
+
+How many values are outliers?
+
+*Lock answer: the number of outliers.*
+:::
+
+::: {.lock}
+### Lock 2: Two Groups of Loans
+
+Two loan categories have these amounts, in thousands of dollars:
+
+- **Home improvement:** 12, 15, 9
+- **Education:** 20, 18, 22, 10
+
+Which group has the larger median? Enter the number of loans in that group.
+
+*Lock answer: the number of loans in the group with the larger median.*
+:::
+
+::: {.lock}
+### Lock 3: How Unusual Is It?
+
+A set of loan amounts has a mean of 40 (thousands) and a standard deviation of 5 (thousands). Compute the z-score of a loan of 55 (thousands).
+
+*Lock answer: the z-score.*
+:::
+
+::: {.lock}
+### Lock 4: The Effect of One Entry
+
+Compute the mean of all nine loan amounts from Lock 1, then round it to the nearest whole number.
+
+*Lock answer: the rounded mean.*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Case file, found under the board:** *"Row 17 of the loan file is the 30. Its timestamp is 2:14 a.m., and the entry was typed in, not imported. Dana wrote: 'Whoever did this knew the mean would look fine.'"*
+
+Her last file is in the archive. Enter the exit code above to open it.
+:::
+
+:::

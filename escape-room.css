@@ -22,6 +22,20 @@ body:has(#room[data-theme="index"]) {
   --bg1: #1d1431; --bg2: #3a1f5c; --accent: #ffb703; --accent2: #fb8500;
   --h-font: 'Bungee', sans-serif; --b-font: 'Work Sans', sans-serif;
 }
+/* ---------- Themes ---------- */
+body:has(#room[data-theme="precinct"]) {
+  --bg1: #1b2430; --bg2: #0a0f15; --accent: #e8c07d; --accent2: #8fb8de;
+  --h-font: 'Special Elite', cursive; --b-font: 'Source Serif 4', serif;
+}
+body:has(#room[data-theme="board"]) {
+  --bg1: #1f3a2a; --bg2: #0b1810; --accent: #ff7b72; --accent2: #f2e394;
+  --h-font: 'Permanent Marker', cursive; --b-font: 'Work Sans', sans-serif;
+}
+body:has(#room[data-theme="archive"]) {
+  --bg1: #2a2a33; --bg2: #08080c; --accent: #d4af37; --accent2: #c9d6df;
+  --h-font: 'Cinzel', serif; --b-font: 'EB Garamond', serif;
+}
+
 
 /* ---------- Page background ---------- */
 
@@ -63,6 +77,25 @@ body:has(#room[data-theme="observatory"])::after {
     radial-gradient(1px 1px at 35% 90%, #fff, transparent);
   background-size: 300px 300px;
   animation: twinkle 40s linear infinite;
+}
+body:has(#room[data-theme="precinct"])::after {
+  background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.7) 100%);
+  animation: lamp 6s ease-in-out infinite;
+}
+body:has(#room[data-theme="board"])::after {
+  background-image:
+    linear-gradient(rgba(242,227,148,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(242,227,148,0.06) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: drift 30s linear infinite;
+}
+body:has(#room[data-theme="archive"])::after {
+  background-image:
+    radial-gradient(1.5px 1.5px at 15% 25%, rgba(212,175,55,0.7), transparent),
+    radial-gradient(1px 1px at 70% 60%, rgba(212,175,55,0.6), transparent),
+    radial-gradient(2px 2px at 85% 20%, rgba(212,175,55,0.5), transparent);
+  background-size: 320px 320px;
+  animation: dust 50s linear infinite;
 }
 
 #room { position: relative; z-index: 1; }

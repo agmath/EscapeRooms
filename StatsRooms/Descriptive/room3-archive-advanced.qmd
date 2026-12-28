@@ -1,0 +1,88 @@
+---
+title: "The Archive 3: The Vanishing Record"
+subtitle: "Descriptive Statistics · Level 3 (Advanced)"
+format:
+  html:
+    css: ../../escape-room.css
+    include-after-body: ../../escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="archive" data-code="8617" data-gate="1439"}
+
+```{=html}
+<section id="gate" class="gate-box">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Sealed Door</h2>
+  <p>This case file is sealed. Enter the exit code you earned in the previous room.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+  </div>
+  <button id="gate-btn" type="button">Open the door</button>
+  <p id="gate-msg" aria-live="polite"></p>
+</section>
+```
+
+::: {.intro}
+Dana's last file was sealed in the archive. Its summary sheet still contains one lost record. The archive's mean and count survived, and so did a few of the remaining values. Reconstruct what was lost, and explain why it matters.
+:::
+
+::: {.lock}
+### Lock 1: The Missing Record
+
+Four loan amounts have a mean of 6 (thousands). Three of them are 2, 5, and 9. Find the fourth.
+
+*Lock answer: the missing amount.*
+:::
+
+::: {.lock}
+### Lock 2: Fixing a Typo
+
+Five loan amounts are 3, 5, 6, 8, and 40 (thousands). The 40 was a data-entry error and should be 400. After correcting it, what is the median?
+
+*Lock answer: the corrected median.*
+:::
+
+::: {.lock}
+### Lock 3: Which Way Does It Lean?
+
+Seven loan amounts are 2, 3, 3, 4, 4, 4, and 11 (thousands). How many of these values lie strictly above the mean?
+
+*Lock answer: the number of values above the mean.*
+:::
+
+::: {.lock}
+### Lock 4: Two Batches, One Average
+
+Batch X has 4 loans with mean 10 (thousands). Batch Y has 6 loans with mean 5 (thousands). Find the mean of all ten loans combined. Careful: the answer is not the average of 10 and 5.
+
+*Lock answer: the combined mean.*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Final case file:** The lost record was an approved loan of 8 thousand, logged at 2:14 a.m. under the audit lead's login, then deleted from the summary. Dana had rebuilt the sheet from the bank's copy, and the numbers only "balance" once the 30 and the missing 8 are both explained. She left one last line: *"The average is lying, and it's lying on purpose."*
+
+You've reached the end of the file. Submit your three exit codes to your instructor.
+:::
+
+:::
