@@ -3,8 +3,8 @@ title: "Evidence Board 2: The Outlier"
 subtitle: "Descriptive Statistics · Level 2 (Expected)"
 format:
   html:
-    css: ../../escape-room.css
-    include-after-body: ../../escape-room.html
+    css: descriptive-stats.css
+    include-after-body: descriptive-stats.html
     toc: false
 ---
 

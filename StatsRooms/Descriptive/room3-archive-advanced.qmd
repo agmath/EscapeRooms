@@ -3,8 +3,8 @@ title: "The Archive 3: The Vanishing Record"
 subtitle: "Descriptive Statistics · Level 3 (Advanced)"
 format:
   html:
-    css: ../../escape-room.css
-    include-after-body: ../../escape-room.html
+    css: descriptive-stats.css
+    include-after-body: descriptive-stats.html
     toc: false
 ---
 
