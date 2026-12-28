@@ -12,12 +12,12 @@ format:
 
 Four rooms, one for each optional retake exam. Solve the four locks in each room, enter the digits into the vault, and escape.
 
-[Room 1: The Function Factory (Exam I)](PreCalcRooms/room1-function-factory.html){.room-link}
+[Room 1: The Function Factory (Exam I)](room1-function-factory.html){.room-link}
 
-[Room 2: Lighthouse Rescue (Exam II)](PreCalcRooms/room2-lighthouse-rescue.html){.room-link}
+[Room 2: Lighthouse Rescue (Exam II)](room2-lighthouse-rescue.html){.room-link}
 
-[Room 3: The Ghost of the Polynomial Mansion (Exam III)](PreCalcRooms/room3-ghost-of-the-polynomial-mansion.html){.room-link}
+[Room 3: The Ghost of the Polynomial Mansion (Exam III)](room3-ghost-of-the-polynomial-mansion.html){.room-link}
 
-[Room 4: Observatory Blackout (Exam IV)](PreCalcRooms/room4-observatory-blackout.html){.room-link}
+[Room 4: Observatory Blackout (Exam IV)](room4-observatory-blackout.html){.room-link}
 
 :::

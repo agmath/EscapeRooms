@@ -14,11 +14,4 @@ If you're feeling good about our course content and want to skip straight to pro
 
 [Descriptive Statistics](DescriptiveIndex.html){.room-link}
 
-[Room 1: The Precinct](room1-precinct-base.html){.room-link}
-
-[Room 2: The Evidence Board](room2-evidence-board-expected.html){.room-link}
-
-[Room 3: The Archive](room3-archive-advanced.html){.room-link}
-
-
 :::
