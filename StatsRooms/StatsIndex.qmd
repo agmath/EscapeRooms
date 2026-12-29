@@ -3,7 +3,7 @@ title: "Introductory Statistics Escape Rooms"
 subtitle: "Pick a Topic if you Dare..."
 format:
   html:
-    css: ../escape-room.css
+    css: stats-landing.css
     include-after-body: ../escape-room.html
     toc: false
 ---
