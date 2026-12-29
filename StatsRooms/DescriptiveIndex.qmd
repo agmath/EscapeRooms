@@ -3,7 +3,7 @@ title: "The Crooked Average"
 subtitle: "Descriptive Statistics: a three-file case"
 format:
   html:
-    css: ../escape-room.css
+    css: descriptive-rooms.css
     include-after-body: ../escape-room.html
     toc: false
 ---
