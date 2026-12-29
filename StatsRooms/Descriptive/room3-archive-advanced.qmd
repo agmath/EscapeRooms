@@ -8,7 +8,7 @@ format:
     toc: false
 ---
 
-::: {#room data-theme="archive" data-code="8617" data-gate="1915"}
+::: {#room data-theme="archive" data-code="9758" data-gate="1915"}
 
 ```{=html}
 <section id="gate" class="gate-box">
@@ -27,39 +27,47 @@ format:
 ```
 
 ::: {.intro}
-Dana's last file was sealed in the archive. Its summary sheet still contains one lost record. The archive's mean and count survived, and so did a few of the remaining values. Reconstruct what was lost, and explain why it matters.
+Dana's last file was sealed in the archive. It seems that she was investigating the 23 year old credit union member with the erroneous \$3,000,000 loan. She found several other loans given to the same individual. Access Dana's file using one of the methods below.
+
+[Make a copy of the loans data in your Google Drive](https://docs.google.com/spreadsheets/d/1dMF2IjVZPunSpZjG8LD_6cryATO2_TgTGnQ9UJVDs6k/copy)
+
+[Download the loans data as Excel (.xlsx)](https://docs.google.com/spreadsheets/d/1dMF2IjVZPunSpZjG8LD_6cryATO2_TgTGnQ9UJVDs6k/export?format=xlsx)
+
+Examine the information that Dana compiled to complete her investigation.
 :::
 
 ::: {.lock}
 ### Lock 1: The Missing Record
 
-Four loan amounts have a mean of 6 (thousands). Three of them are 2, 5, and 9. Find the fourth.
+On the `active_loans` sheet, the member has four active loans but one of the loan amounts is missing. Dana was able to recover the average across the loan amounts and noted that the average loan amount for this customer was \$70,000. Find the missing loan amount.
 
-*Lock answer: the missing amount.*
+*Lock answer: the sum of all the digits in the missing amount.*
 :::
 
 ::: {.lock}
-### Lock 2: Fixing a Typo
+### Lock 2: An Abundance of Loans
 
-Five loan amounts are 3, 5, 6, 8, and 40 (thousands). The 40 was a data-entry error and should be 400. After correcting it, what is the median?
+It looks like Dana identified an individual whose been very busy with loan applications. You can find all of the historical loan application information for this individual on the `application_history` tab. 
 
-*Lock answer: the corrected median.*
+Find the total number of loans that were denied for this individual. Loan denials are indicated by a $0$ in the `loan_status` column.
+
+*Lock answer: the sum of the digits in the number of loans denied.*
 :::
 
 ::: {.lock}
-### Lock 3: Which Way Does It Lean?
+### Lock 3: Optimizing Loan Intent
 
-Seven loan amounts are 2, 3, 3, 4, 4, 4, and 11 (thousands). How many of these values lie strictly above the mean?
+It's becoming clear that this 23 year old individual was engaging in bank fraud. They applied for nearly 40 loans across several different intents. Identify the least successful loan intent category that this individual applied for. That is, the category with the lowest number of approved loans.
 
-*Lock answer: the number of values above the mean.*
+*Lock answer: the number of approved loans in that least successful category.*
 :::
 
 ::: {.lock}
-### Lock 4: Two Batches, One Average
+### Lock 4: Wait a Minute...
 
-Batch X has 4 loans with mean 10 (thousands). Batch Y has 6 loans with mean 5 (thousands). Find the mean of all ten loans combined. Careful: the answer is not the average of 10 and 5.
+Calculate the average approved loan amount for each of the loan intent categories. Identify which loan category has the highest average approved loan amount.
 
-*Lock answer: the combined mean.*
+*Lock answer: the sum of the digits in the highest average.*
 :::
 
 ```{=html}
@@ -80,9 +88,21 @@ Batch X has 4 loans with mean 10 (thousands). Batch Y has 6 loans with mean 5 (t
 ```
 
 ::: {.reveal}
-**Final case file:** The lost record was an approved loan of 8 thousand, logged at 2:14 a.m. under the audit lead's login, then deleted from the summary. Dana had rebuilt the sheet from the bank's copy, and the numbers only "balance" once the 30 and the missing 8 are both explained. She left one last line: *"The average is lying, and it's lying on purpose."*
+**Final case file:** Dana's notes show the 23-year-old member never applied for most of these loans. The applications were filed under their name, but the submission records point to the audit lead's login. Someone used a young member's identity to probe which loan types the bank would approve, and the denials were test runs. The $3,000,000 entry and the missing approved loan were used to hide the real pattern: the average looked fine because the fraud was spread across the portfolio. The member wasn't the fraudster. They were the cover.
 
-You've reached the end of the file. Submit your three exit codes to your instructor.
+Dana's last line on the file: *"The average is lying, and it's lying on purpose. Check who clicked submit."*
+
+<details class="epilogue">
+<summary><strong>Open the epilogue</strong></summary>
+
+<p>The audit lead's login was borrowed, not stolen. Loan operations supervisor <em>Owen Pierce</em> had the lead's password from a shared training account, and he used it at 2:14 a.m. to type in the $3,000,000 entry and to file the applications. Pierce wanted the bank's average to look healthy during the audit so the loan applications he used to probe would not raise alarms. When Dana noticed the mismatch, Pierce deleted the missing approved loan from the summary to close the gap.</p>
+
+<p>Dana was never in danger. She copied the bank's original records to a flash drive before the summary was edited, then left the building and headed to the sister branch on Mill Street. Her last message on the case board gives her location: <em>"Safe. Records office, Bayview branch. Bring the drive and the 8 thousand file."</em> The 23-year-old member was contacted, confirmed they never applied for these loans, and had their profile flagged for review.</p>
+
+<p>Pierce was terminated and arrested that afternoon.</p>
+
+</details>
+
 :::
 
 :::
