@@ -3,8 +3,8 @@ title: "Observatory Blackout"
 subtitle: "MAT142 Retake Escape Room · Exam IV"
 format:
   html:
-    css: ../../escape-room.css
-    include-after-body: ../../escape-room.html
+    css: PreCalc-POC.css
+    include-after-body: PreCalc-POC.html
     toc: false
 ---
 

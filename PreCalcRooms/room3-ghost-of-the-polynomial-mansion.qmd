@@ -3,8 +3,8 @@ title: "The Ghost of the Polynomial Mansion"
 subtitle: "MAT142 Retake Escape Room · Exam III"
 format:
   html:
-    css: ../../escape-room.css
-    include-after-body: ../../escape-room.html
+    css: PreCalc-POC.css
+    include-after-body: PreCalc-POC.html
     toc: false
 ---
 
