@@ -93,7 +93,7 @@ window.Quarto = {
 </header>
 
 
-<div id="room" data-theme="board" data-code="1439" data-gate="5469">
+<div id="room" data-theme="board" data-code="1915" data-gate="5469">
 <section id="gate" class="gate-box">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <h2 class="anchored">The Sealed Door</h2>
@@ -108,35 +108,34 @@ window.Quarto = {
   <p id="gate-msg" aria-live="polite"></p>
 </section>
 <div class="intro">
-<p>Dana’s file for last month has nine loan amounts, in thousands of dollars:</p>
-<p><span class="math display">\[4,\quad 5,\quad 5,\quad 6,\quad 7,\quad 8,\quad 8,\quad 9,\quad 30\]</span></p>
-<p>Everyone on the audit team says the average is “about normal.” Pin down what is actually going on.</p>
+<p>The chief has asked you to investigate Dana’s loan file for the last month for abnormalities.</p>
+<p><a href="https://docs.google.com/spreadsheets/d/1dMF2IjVZPunSpZjG8LD_6cryATO2_TgTGnQ9UJVDs6k/copy">Make a copy of the loans data in your Google Drive</a></p>
+<p><a href="https://docs.google.com/spreadsheets/d/1dMF2IjVZPunSpZjG8LD_6cryATO2_TgTGnQ9UJVDs6k/export?format=xlsx">Download the loans data as Excel (.xlsx)</a></p>
+<p>Everyone on the audit team has said that everything looks “about normal”. Pin down what is actually going on.</p>
 </div>
 <section id="lock-1-the-suspicious-entry" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-1-the-suspicious-entry">Lock 1: The Suspicious Entry</h3>
-<p>Using the nine loan amounts above, split the data at the median, find the first and third quartiles, and compute the interquartile range (IQR). Then apply the 1.5 × IQR rule: a value is an outlier if it lies more than <span class="math inline">\(1.5 \times \text{IQR}\)</span> above the third quartile or below the first quartile.</p>
-<p>How many values are outliers?</p>
+<p>The typical loan approved by Harbor Credit Union is under $40,000. Investigate Dana’s loans file to identify any outliers.</p>
+<p>How many values are outliers above the $40,000 threshold?</p>
 <p><em>Lock answer: the number of outliers.</em></p>
 </section>
-<section id="lock-2-two-groups-of-loans" class="level3 lock">
-<h3 class="anchored" data-anchor-id="lock-2-two-groups-of-loans">Lock 2: Two Groups of Loans</h3>
-<p>Two loan categories have these amounts, in thousands of dollars:</p>
-<ul>
-<li><strong>Home improvement:</strong> 12, 15, 9</li>
-<li><strong>Education:</strong> 20, 18, 22, 10</li>
-</ul>
-<p>Which group has the larger median? Enter the number of loans in that group.</p>
-<p><em>Lock answer: the number of loans in the group with the larger median.</em></p>
+<section id="lock-2-two-measures-of-center" class="level3 lock">
+<h3 class="anchored" data-anchor-id="lock-2-two-measures-of-center">Lock 2: Two Measures of Center</h3>
+<p>Calculate the <em>mean</em> and the <em>median</em> loan amount. How much larger is the mean than the median?</p>
+<p><em>Lock answer: the difference between the mean and median, rounded to thousands.</em></p>
 </section>
 <section id="lock-3-how-unusual-is-it" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-3-how-unusual-is-it">Lock 3: How Unusual Is It?</h3>
-<p>A set of loan amounts has a mean of 40 (thousands) and a standard deviation of 5 (thousands). Compute the z-score of a loan of 55 (thousands).</p>
-<p><em>Lock answer: the z-score.</em></p>
+<p>We’ve verified that the loan amount for the 23 year old male in row 7 of the spreadsheet contains a data entry error. That loan should be for $30,000 rather than $3,000,000. Correct that entry in the file. Find the <em>mean</em> and <em>standard deviation</em> of the corrected loan amounts.</p>
+<p>Remember that a <span class="math inline">\(z\)</span>-score for an observed value <span class="math inline">\(x\)</span> is calculated as <span class="math inline">\(\displaystyle{z = \frac{x - \mu}{\sigma}}\)</span>, where <span class="math inline">\(\mu\)</span> is the mean and <span class="math inline">\(\sigma\)</span> is the standard deviation. A <span class="math inline">\(z\)</span>-score measures the number of standard deviations above or below the mean an observation falls.</p>
+<p>Calculate the <span class="math inline">\(z\)</span>-score for a $30,000 loan.</p>
+<p><em>Lock answer: the z-score, rounded to a full number of standard deviations.</em></p>
 </section>
-<section id="lock-4-the-effect-of-one-entry" class="level3 lock">
-<h3 class="anchored" data-anchor-id="lock-4-the-effect-of-one-entry">Lock 4: The Effect of One Entry</h3>
-<p>Compute the mean of all nine loan amounts from Lock 1, then round it to the nearest whole number.</p>
-<p><em>Lock answer: the rounded mean.</em></p>
+<section id="lock-4-credit-scores" class="level3 lock">
+<h3 class="anchored" data-anchor-id="lock-4-credit-scores">Lock 4: Credit Scores</h3>
+<p>Find the maximum credit score across the entire data set and locate that individual. Check back in on the 23 year old male from row 7 and compare the loan interest rates between these two individuals.</p>
+<p>How many times higher is the interest rate given to the individual with the high credit score than the interest rate being paid by the 23 year old?</p>
+<p><em>Lock answer: the multiplier, rounded to the nearest integer.</em></p>
 </section>
 <section id="vault" class="vault">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
@@ -153,7 +152,7 @@ window.Quarto = {
   <div id="confetti" aria-hidden="true"></div>
 </section>
 <div class="reveal">
-<p><strong>Case file, found under the board:</strong> <em>“Row 17 of the loan file is the 30. Its timestamp is 2:14 a.m., and the entry was typed in, not imported. Dana wrote: ‘Whoever did this knew the mean would look fine.’”</em></p>
+<p><strong>Case file, found under the board:</strong> <em>“Row 7 of the loan file is looking very suspicious. The timestamp on the entry is 2:14 a.m., and the entry was typed in, not imported. Dana wrote: ‘Whoever did this knew the mean would look fine.’”</em></p>
 <p>Her last file is in the archive. Enter the exit code above to open it.</p>
 </div>
 </div>
