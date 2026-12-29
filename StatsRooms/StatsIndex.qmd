@@ -1,0 +1,17 @@
+---
+title: "Introductory Statistics Escape Rooms"
+subtitle: "Pick a Topic if you Dare..."
+format:
+  html:
+    css: ../escape-room.css
+    include-after-body: ../escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="index" data-hash=""}
+
+If you're feeling good about our course content and want to skip straight to problem-solving rather than engaging in lecture, you can work through the corresponding escape rooms. Each escape room is a three-stage experience with a storyline that is continued across the three stages. Escape all three stages by solving problems that show increased mastery of the day's content and unlock the full story.
+
+[Descriptive Statistics](DescriptiveIndex.html){.room-link}
+
+:::

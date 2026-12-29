@@ -1,6 +1,6 @@
 ---
-title: "MAT142 Retake Escape Rooms"
-subtitle: "Pick a room and start solving"
+title: "Dr. Gilbert's Escape Rooms"
+subtitle: "Choose Your Course"
 format:
   html:
     css: escape-room.css
@@ -10,14 +10,12 @@ format:
 
 ::: {#room data-theme="index" data-hash=""}
 
-Four rooms, one for each optional retake exam. Solve the four locks in each room, enter the digits into the vault, and escape.
+I'm constructing *escape room* activities for several of my courses. These are designed for students who feel ready to just solve problems and don't feel the need to follow a guided lecture in class. Not every class meeting has an associated escape room, but I'm continuing to add all the time.
 
-[Room 1: The Function Factory (Exam I)](room1-function-factory.html){.room-link}
+Choose your course:
 
-[Room 2: Lighthouse Rescue (Exam II)](room2-lighthouse-rescue.html){.room-link}
+[MAT142: PreCaclulus with Limits](PreCalcRooms/PreCalcIndex.html){.room-link}
 
-[Room 3: The Ghost of the Polynomial Mansion (Exam III)](room3-ghost-of-the-polynomial-mansion.html){.room-link}
-
-[Room 4: Observatory Blackout (Exam IV)](room4-observatory-blackout.html){.room-link}
+[MAT240/241: Introductory Statistics](StatsRooms/StatsIndex.html){.room-link}
 
 :::

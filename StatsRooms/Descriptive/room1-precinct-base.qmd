@@ -1,0 +1,84 @@
+---
+title: "Precinct File 1: The Crooked Average"
+subtitle: "Descriptive Statistics · Level 1 (Base)"
+format:
+  html:
+    css: descriptive-stats.css
+    include-after-body: descriptive-stats.html
+    toc: false
+---
+
+::: {#room data-theme="precinct" data-code="5469" data-gate=""}
+
+::: {.intro}
+Harbor Credit Union's audit is tomorrow morning. Dana Reyes, the analyst who flagged strange loan records, has vanished. Her last note on the case board reads only: *"The average is lying."* Start with the basics: the applicant sheet and the loan amounts she left behind.
+:::
+
+::: {.lock}
+### Lock 1: The Applicant Sheet
+
+Ten applicants listed their home ownership status, in order:
+
+RENT, MORTGAGE, RENT, OWN, RENT, OTHER, MORTGAGE, RENT, OWN, RENT
+
+How many applicants rent? Use paper, a calculator, or any tool you like.
+
+*Lock answer: the number of applicants who rent.*
+:::
+
+::: {.lock}
+### Lock 2: Categories on the Sheet
+
+Using the same ten applicants from Lock 1, how many different categories (levels) appear on the sheet?
+
+*Lock answer: the number of distinct categories.*
+:::
+
+::: {.lock}
+### Lock 3: The Average Loan
+
+Five applicants requested these loan amounts, in thousands of dollars:
+
+$$4,\quad 7,\quad 6,\quad 9,\quad 4$$
+
+Compute the mean loan amount.
+
+*Lock answer: the mean (in thousands).*
+:::
+
+::: {.lock}
+### Lock 4: The Middle Loan
+
+Seven other applicants requested these loan amounts, in thousands of dollars:
+
+$$12,\quad 3,\quad 8,\quad 15,\quad 7,\quad 9,\quad 10$$
+
+Find the median loan amount.
+
+*Lock answer: the median (in thousands).*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Case file, found in Dana's desk drawer:** *"The applicant sheet has 10 people. The system says 12 applied this week. Two rows are gone, and nobody will say where they went."*
+
+Her next file is the evidence board. Enter the exit code above to open it. (Solve Room 1 before you try Room 2.)
+:::
+
+:::
