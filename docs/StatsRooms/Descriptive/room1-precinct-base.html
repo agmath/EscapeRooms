@@ -145,6 +145,99 @@ window.Quarto = {
 
 </main>
 <!-- /main column -->
+<script>
+(function () {
+  const room = document.getElementById('room');
+  if (!room) return;
+
+  const code = room.dataset.code || '';   // this room's exit code (plain text, no hashing)
+  const gate = room.dataset.gate || '';   // previous room's exit code, if this room is gated
+
+  const msg = room.querySelector('#msg');
+  const gateMsg = room.querySelector('#gate-msg');
+  const confetti = room.querySelector('#confetti');
+
+  // Wire a row of digit boxes; returns a function that reads the typed digits.
+  function wire(container, onEnter) {
+    const inputs = Array.from(container.querySelectorAll('.digit-input'));
+    inputs.forEach((inp, i) => {
+      inp.addEventListener('input', () => {
+        inp.value = inp.value.replace(/\D/g, '').slice(-1);
+        if (inp.value && inputs[i + 1]) inputs[i + 1].focus();
+      });
+      inp.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') onEnter();
+        if (e.key === 'Backspace' && !inp.value && inputs[i - 1]) inputs[i - 1].focus();
+      });
+    });
+    return () => inputs.map(i => i.value).join('');
+  }
+
+  function shake(el) {
+    el.classList.remove('jam');
+    void el.offsetWidth;
+    el.classList.add('jam');
+  }
+
+  // Gate: a sealed door that opens with the previous room's exit code.
+  const gateEl = room.querySelector('#gate');
+  if (gateEl && gate) {
+    room.classList.add('gated');
+    const readGate = wire(gateEl, tryGate);
+    room.querySelector('#gate-btn').addEventListener('click', tryGate);
+    function tryGate() {
+      if (readGate().length < 4) { gateMsg.textContent = 'Enter all four digits first.'; return; }
+      if (readGate() === gate) {
+        room.classList.remove('gated');
+        gateMsg.textContent = '';
+      } else {
+        shake(gateEl);
+        gateMsg.textContent = 'The door stays sealed. Check the exit code you earned in the previous room.';
+      }
+    }
+  }
+
+  // Vault: this room's own lock code.
+  const vaultEl = room.querySelector('#vault');
+  if (vaultEl) {
+    const readVault = wire(vaultEl, tryVault);
+    room.querySelector('#try').addEventListener('click', tryVault);
+    function tryVault() {
+      if (room.classList.contains('gated')) return;
+      const entered = readVault();
+      if (entered.length < 4) { msg.style.color = ''; msg.textContent = 'Enter all four digits first.'; return; }
+      if (entered === code) {
+        unlockRoom();
+      } else {
+        shake(vaultEl);
+        msg.style.color = '#ff6b6b';
+        msg.textContent = 'Clunk! The vault stays locked. Recheck your lock answers.';
+      }
+    }
+  }
+
+  function unlockRoom() {
+    room.classList.add('escaped');
+    msg.style.color = '#6ee7b7';
+    msg.textContent = 'Case cracked! Your exit code is ' + code + '. Keep it: it opens the next file.';
+    room.querySelector('#try').disabled = true;
+    burst();
+  }
+
+  function burst() {
+    if (!confetti) return;
+    const colors = ['#e8c07d', '#6ee7b7', '#ff7b72', '#8fb8de', '#d4af37'];
+    for (let i = 0; i < 90; i++) {
+      const s = document.createElement('span');
+      s.style.left = Math.random() * 100 + 'vw';
+      s.style.background = colors[i % colors.length];
+      s.style.animationDelay = Math.random() * 1.2 + 's';
+      confetti.appendChild(s);
+    }
+    setTimeout(() => { confetti.innerHTML = ''; }, 6000);
+  }
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
