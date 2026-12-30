@@ -13,7 +13,7 @@ format:
 If you're feeling good about our course content and want to skip straight to problem-solving rather than engaging in lecture, you can work through the corresponding escape rooms. Each escape room is a three-stage experience with a storyline that is continued across the three stages. Escape all three stages by solving problems that show increased mastery of the day's content and unlock the full story.
 
 [Descriptive Statistics](DescriptiveIndex.html){.room-link}
-[Discrete Probability](DescriptiveIndex.html){.room-link}
-[The Normal Distribution](DescriptiveIndex.html){.room-link}
+[Discrete Probability](DiscreteProbIndex.html){.room-link}
+[The Normal Distribution](NormalIndex.html){.room-link}
 
 :::
