@@ -1,101 +1,162 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Courier+Prime:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:wght@400;600&display=swap');
 
-/* Noir landing page: only applies when #room[data-theme="index"] is present */
+/* Statistics escape rooms landing page: a private investigation firm's
+   case office. Muted blue-gray walls, a letterhead header, filing-tab case
+   links, and a faint "confidential" stamp. Contrast is kept soft for long
+   sessions. Scoped to the index room. */
 
 body:has(#room[data-theme="index"]) {
-  --ink: #e8e6e1;
-  --muted: #9a9790;
-  --accent: #c0392b;
-  --rule: #3a3a3a;
+  --wall: #232b35;
+  --wall-deep: #161c24;
+  --letterhead: #2e3a47;
+  --paper: #e6e0cf;
+  --paper-dim: #bfb8a3;
+  --manila: #c9b47e;
+  --string: #a8594f;
+  --ink-blue: #8aa4bd;
+  --rule: rgba(230, 224, 207, 0.13);
+
   background:
-    linear-gradient(180deg, rgba(0,0,0,0) 60%, rgba(0,0,0,0.85) 100%),
-    radial-gradient(ellipse at 50% -10%, #2b2b2b 0%, #111 45%, #050505 100%) fixed !important;
-  color: var(--ink);
-  font-family: 'Courier Prime', 'Courier New', monospace;
+    radial-gradient(ellipse at 15% 0%, #2e3945 0%, transparent 55%),
+    linear-gradient(180deg, var(--wall) 0%, var(--wall-deep) 100%) fixed;
+  color: var(--paper-dim);
+  font-family: 'Source Serif 4', Georgia, serif;
   font-size: 1.08rem;
-  line-height: 1.6;
+  line-height: 1.65;
   min-height: 100vh;
 }
 
-/* Venetian-blind shadows across the page */
-body:has(#room[data-theme="index"])::after {
+/* Faint dot grid, like graph paper on an office wall */
+body:has(#room[data-theme="index"])::before {
   content: "";
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 0;
-  background: repeating-linear-gradient(
-    180deg,
-    rgba(0,0,0,0.35) 0px,
-    rgba(0,0,0,0.35) 14px,
-    rgba(0,0,0,0) 14px,
-    rgba(0,0,0,0) 28px
-  );
+  background-image: radial-gradient(rgba(230,224,207,0.05) 1px, transparent 1px);
+  background-size: 22px 22px;
 }
 
-#room[data-theme="index"] {
+/* The office panel: letterhead on top, file body below */
+#room {
   position: relative;
   z-index: 1;
-  max-width: 760px;
-  margin: 0 auto;
-  padding: 3rem 1.5rem;
+  max-width: 50rem;
+  margin: 2.4rem auto;
+  background: rgba(46, 58, 71, 0.22);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+  padding: 0 2.6rem 2.4rem;
+  overflow: hidden;
+}
+
+/* Letterhead band above the title */
+#room::before {
+  content: "CASE REVIEW DIVISION  ·  CONFIDENTIAL  ·  FILE 0-STATS";
+  display: block;
+  margin: 0 -2.6rem 1.8rem;
+  padding: 0.7rem 2.6rem;
+  background: var(--letterhead);
+  border-bottom: 2px solid var(--manila);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  color: var(--ink-blue);
+}
+
+/* Diagonal "CONFIDENTIAL" stamp in the corner of the panel */
+#room::after {
+  content: "CONFIDENTIAL";
+  position: absolute;
+  top: 4.2rem;
+  right: 1.6rem;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.2em;
+  color: var(--string);
+  border: 2px solid var(--string);
+  padding: 0.2rem 0.7rem;
+  transform: rotate(-6deg);
+  opacity: 0.45;
+  pointer-events: none;
 }
 
 body:has(#room[data-theme="index"]) .quarto-title-block {
   background: none;
-  border-bottom: 1px solid var(--rule);
-  padding-bottom: 1.5rem;
-  margin-bottom: 2rem;
+  border: none;
+  padding-top: 0.4rem;
+  margin-bottom: 1.4rem;
 }
 
-body:has(#room[data-theme="index"]) h1,
 body:has(#room[data-theme="index"]) .quarto-title-block .title {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-weight: 900;
-  font-size: 3rem;
-  letter-spacing: 0.02em;
-  color: var(--ink);
-  text-transform: uppercase;
+  font-family: 'Libre Baskerville', Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--paper);
+  line-height: 1.15;
 }
 
 body:has(#room[data-theme="index"]) .quarto-title-block .subtitle {
-  font-family: 'Courier Prime', monospace;
-  color: var(--muted);
-  font-style: italic;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  color: var(--manila);
+  margin-top: 0.5rem;
 }
 
-body:has(#room[data-theme="index"]) p {
-  color: var(--ink);
-}
-
-/* Case-file links */
-body:has(#room[data-theme="index"]) .room-link {
-  display: block;
-  background: #0d0d0d;
-  border: 1px solid var(--rule);
-  border-left: 4px solid var(--accent);
-  padding: 1rem 1.4rem;
-  margin: 1rem 0;
-  color: var(--ink);
-  text-decoration: none;
-  font-family: 'Courier Prime', monospace;
-  transition: background 0.2s, border-color 0.2s, transform 0.2s;
-}
-
-body:has(#room[data-theme="index"]) .room-link:hover,
-body:has(#room[data-theme="index"]) .room-link:focus-visible {
-  background: #161616;
-  border-color: var(--accent);
-  transform: translateX(6px);
-  outline: none;
+body:has(#room[data-theme="index"]) h2,
+body:has(#room[data-theme="index"]) h3 {
+  font-family: 'Libre Baskerville', Georgia, serif;
+  color: var(--paper);
 }
 
 body:has(#room[data-theme="index"]) a {
-  color: var(--accent);
+  color: var(--ink-blue);
+}
+
+/* Case links: manila filing tabs numbered like case files */
+body:has(#room[data-theme="index"]) .room-link {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 0.9rem 0;
+  padding: 0.8rem 1.1rem 0.8rem 0.9rem;
+  background: linear-gradient(180deg, #d4c28d 0%, var(--manila) 100%);
+  color: #2a2519;
+  border-radius: 2px 10px 2px 2px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.25);
+  text-decoration: none;
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+body:has(#room[data-theme="index"]) .room-link::before {
+  content: "CASE " attr(data-case);
+  flex: none;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: #5b4f2c;
+  border-right: 1px solid rgba(42,37,25,0.35);
+  padding-right: 0.9rem;
+}
+
+body:has(#room[data-theme="index"]) .room-link:nth-of-type(1)::before { content: "CASE 01"; }
+body:has(#room[data-theme="index"]) .room-link:nth-of-type(2)::before { content: "CASE 02"; }
+body:has(#room[data-theme="index"]) .room-link:nth-of-type(3)::before { content: "CASE 03"; }
+body:has(#room[data-theme="index"]) .room-link:nth-of-type(4)::before { content: "CASE 04"; }
+
+body:has(#room[data-theme="index"]) .room-link:hover,
+body:has(#room[data-theme="index"]) .room-link:focus-visible {
+  transform: translateX(5px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.35), -3px 0 0 var(--string);
+  outline: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  body:has(#room[data-theme="index"]) .room-link {
-    transition: none;
-  }
+  body:has(#room[data-theme="index"]) .room-link { transition: none; }
 }
