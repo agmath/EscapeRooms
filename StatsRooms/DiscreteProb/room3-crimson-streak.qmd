@@ -1,0 +1,92 @@
+---
+title: "Case File 3: The Crimson Streak"
+subtitle: "Discrete Probability · Level 3 (Advanced)"
+format:
+  html:
+    css: discrete-prob-rooms.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="archive" data-code="9633" data-gate="4154"}
+
+::: {.intro}
+The Crimson table logged 16 reds in a 20-spin window. The Gaming Commission received a referral from floor management after a VIP patron, Richard Calloway, complained about losing at the table, and the referral included the streak. Your job is to investigate whether a streak like this is consistent with a fair wheel, where P(red) = 18/38.
+:::
+
+```{=html}
+<section id="gate" class="gate-box">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Sealed Door</h2>
+  <p>This case file is sealed. Enter the exit code you earned in the previous room.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+  </div>
+  <button id="gate-btn" type="button">Open the door</button>
+  <p id="gate-msg" aria-live="polite"></p>
+</section>
+```
+
+::: {.lock}
+### Lock 1: Locked in
+
+Find the probability of at least 10 spins settling on red, but no more than 16 out of 20 roulette games. As a reminder, on a single spin, $P\left(\text{red}\right) = 18/38$.
+
+*Lock answer: The singles digit of the rounded percentage*
+:::
+
+::: {.lock}
+### Lock 2: Locked out
+
+Given the same scenario, find the probability of more than 5 spins settling on red, but no more than 15 out of the 20 total roulette games.
+
+*Lock answer: The singles digit of the rounded percentage*
+:::
+
+::: {.lock}
+### Lock 3: The Streak
+
+Find the probability of at least 16 out of 20 spins settling on red. Express it as a percent rounded to one decimal place.
+
+*Lock answer: The tenths digit of the percentage*
+:::
+
+::: {.lock}
+### Lock 4: The Threshold
+
+Find the smallest number of spins settling on red out of 20 total roulette games such that the probability of at most that number of reds exceeds 90%.
+
+*Lock answer: The sum of the digits in the number of spins*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Final case file:** A 16-red streak in 20 spins has under a 0.3% chance on a fair wheel, which is exactly why the referral reached the Board and you were sent to investigate. The 20 spins were not chosen at random, though. Mara Kessler picked the worst 20-spin window from nine hundred spins across three shifts, and she made the referral to the board under the policy for VIP table complaints. Calloway had only asked management for a comp on his losses. He never expected it to result in a formal investigation by the Gaming Commission.
+
+The full log shows the Crimson wheel is fair. Tomas Reyes never cheated. He was the name Mara needed attached to the streak.
+
+The real manipulation is in the Lucky Seven bank. Devin Hale edited the bonus log to match the advertised 1-in-20 rate, but the machines' raw meters show higher-frequency bonuses routed to an account in Calloway's name. Mara and Devin did the work. Mara knew that a table investigation would take focus away from the slots. 
+
+*"The streak was real, but the reason you were shown it was just a distraction."*
+:::
+
+:::

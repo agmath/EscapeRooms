@@ -1,0 +1,88 @@
+---
+title: "Case File 2: The Lucky Seven Audit"
+subtitle: "Discrete Probability · Level 2 (Expected)"
+format:
+  html:
+    css: discrete-prob-rooms.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="board" data-code="4154" data-gate="2865"}
+
+::: {.intro}
+The Lucky Seven slots are advertised to hit a bonus on about 1 in 20 pulls. You receive a sample of 30 pulls from the slot floor. Devin Hale's log shows a handful of bonuses, and the slots are quiet. Every lock in this room uses the same rule: the answer is the ones digit of the calculated probability, rounded to the nearest whole percent.
+:::
+
+```{=html}
+<section id="gate" class="gate-box">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Sealed Door</h2>
+  <p>This case file is sealed. Enter the exit code you earned in the previous room.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+  </div>
+  <button id="gate-btn" type="button">Open the door</button>
+  <p id="gate-msg" aria-live="polite"></p>
+</section>
+```
+
+::: {.lock}
+### Lock 1: One Bonus
+
+Find the probability of **exactly one** bonus in 30 spins, where each spin has a 1 in 20 chance of a bonus. Round to the nearest whole percent.
+
+*Lock answer: The singles digit in the percentage*
+:::
+
+::: {.lock}
+### Lock 2: No More Than Two
+
+Find the probability of **no more than two** bonuses in 30 spins, with the same 1 in 20 chance per spin. Round to the nearest whole percent.
+
+*Lock answer: The singles digit in the percentage*
+:::
+
+::: {.lock}
+### Lock 3: More Than One
+
+Find the probability of **more than one** bonus in 30 spins, with the same 1 in 20 chance per spin. Round to the nearest whole percent.
+
+*Lock answer: The singles digit in the percentage*
+:::
+
+::: {.lock}
+### Lock 4: Fewer Than Four
+
+Find the probability of **fewer than four** bonuses in 30 spins, with the same 1 in 20 chance per spin. Round to the nearest whole percent.
+
+*Lock answer: The singles digit in the percentage*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Your second note:** The bonus rate in Devin's log looks ordinary. A fair bank would produce a sample like this more often than not, so nothing here proves the slots are rigged. Still, Devin's meter printout and his log don't quite agree on the spin count. Mara suggests the table is the bigger concern, since the Crimson reds have been running hot all week.
+
+Exit code **5154** opens the next file.
+:::
+
+:::

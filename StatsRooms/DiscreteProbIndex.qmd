@@ -1,0 +1,20 @@
+---
+title: "Stacked Odds"
+subtitle: "Discrete Probability: a three-file case at the Blackwater Queen"
+format:
+  html:
+    css: discrete-prob-index.css
+    toc: false
+---
+
+::: {#room data-theme="index" data-code="" data-gate=""}
+
+The Gaming Control Board has sent you to the Blackwater Queen. A complaint about one table has turned into a question about the whole floor. Work through the three files in order. Each file's exit code opens the next.
+
+[File 1: Know the Games (base)](DiscreteProb/room1-know-the-games.html){.room-link}
+
+[File 2: The Lucky Seven Audit (expected)](DiscreteProb/room2-lucky-seven-audit.html){.room-link}
+
+[File 3: The Crimson Streak (advanced)](DiscreteProb/room3-crimson-streak.html){.room-link}
+
+:::

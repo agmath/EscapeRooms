@@ -1,0 +1,74 @@
+---
+title: "Case File 1: Know the Games"
+subtitle: "Discrete Probability · Level 1 (Base)"
+format:
+  html:
+    css: discrete-prob-rooms.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="precinct" data-code="2865" data-gate=""}
+
+::: {.intro}
+The Gaming Control Board has sent you to the Blackwater Queen riverboat casino. Patrons have complained about the Lucky Seven slots and the Crimson roulette table. Before you can judge any game, you need to understand its odds.
+
+You meet three people on the floor. **Mara Kessler** runs floor operations and has drawn the historical game logs you'll be investigating. **Tomas Reyes** works the Crimson roulette wheel, where the streak in question happened. **Devin Hale** oversees the slot machines. Start by understanding the games.
+:::
+
+::: {.lock}
+### Lock 1: The Wheel
+
+An American roulette wheel has 38 pockets, 18 red and 18 black. How many pockets are neither red nor black?
+
+*Lock answer: the number of pockets that are neither red, nor black*
+:::
+
+::: {.lock}
+### Lock 2: The Top Card
+
+You draw the top card of a well-shuffled 52-card deck. What is the probability it is a king, rounded to the nearest whole percent?
+
+*Lock answer: the probability of drawing a king, rounded to the nearest whole percent*
+:::
+
+::: {.lock}
+### Lock 3: Every Possible Hand
+
+How many different two-card hands can be dealt from a 52-card deck?
+
+*Lock answer: the singles digit in the total possible number of two-card hands*
+:::
+
+::: {.lock}
+### Lock 4: The Winning Hand
+
+What is the probability that a two-card hand is an ace plus a ten-value card (10, J, Q, or K), rounded to the nearest whole percent?
+
+*Lock answer: the probability rounded to the nearest whole percentage*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Your first note from the floor:** The rulebook checks out. Nothing about the wheel or the cards looks wrong. Mara has already asked you to start with the Crimson table, and Devin has offered to walk you through the slot bank tomorrow.
+
+Exit code **2865** opens the next file.
+:::
+
+:::
