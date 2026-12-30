@@ -1,6 +1,6 @@
 ---
 title: "Case File 3: The Crimson Streak"
-subtitle: "Discrete Probability · Level 3 (Advanced)"
+subtitle: "Discrete Probability · Level 3"
 format:
   html:
     css: discrete-prob-rooms.css

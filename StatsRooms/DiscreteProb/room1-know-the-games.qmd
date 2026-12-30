@@ -1,6 +1,6 @@
 ---
 title: "Case File 1: Know the Games"
-subtitle: "Discrete Probability · Level 1 (Base)"
+subtitle: "Discrete Probability · Level 1"
 format:
   html:
     css: discrete-prob-rooms.css

@@ -1,0 +1,20 @@
+---
+title: "The Quiet Well"
+subtitle: "Normal Distribution: a three-file case in Ashford County"
+format:
+  html:
+    css: normal-index.css
+    toc: false
+---
+
+::: {#room data-theme="index" data-code="" data-gate=""}
+
+A dairy herd is sick and a veterinarian is suspicious of a nearby watering well. The Ashford County Groundwater Office has sent you to find out what's going on. Work through the three files in order. Each file's exit code opens the next.
+
+[File 1: The Sick Herd](Normal/room1-sick-herd.html){.room-link}
+
+[File 2: The Consultant's Model](Normal/room2-consultants-model.html){.room-link}
+
+[File 3: The Missing Tail](Normal/room3-missing-tail.html){.room-link}
+
+:::

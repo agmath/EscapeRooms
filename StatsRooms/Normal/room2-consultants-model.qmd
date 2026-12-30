@@ -1,0 +1,88 @@
+---
+title: "Case File 2: The Consultant's Model"
+subtitle: "Normal Distribution · Level 2"
+format:
+  html:
+    css: normal-rooms.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="ledger" data-code="7953" data-gate="3485"}
+
+::: {.intro}
+A consultant hired by Ridgeline Poultry filed a report calling the nitrate readings normal variation. The report fits a normal model to the submitted wells with mean 4.0 mg/L and standard deviation 1.5 mg/L, and argues that readings above 10 mg/L are almost impossible. Investigate that claim against the model the report actually used.
+:::
+
+```{=html}
+<section id="gate" class="gate-box">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Sealed Door</h2>
+  <p>This case file is sealed. Enter the exit code you earned in the previous file.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+  </div>
+  <button id="gate-btn" type="button">Open the door</button>
+  <p id="gate-msg" aria-live="polite"></p>
+</section>
+```
+
+::: {.lock}
+### Lock 1: Below Two and a Half
+
+Find the probability that a well reads **less than 2.5 mg/L** under the consultant's model. Round to the nearest whole percent.
+
+*Lock answer: The sum of the digits in the rounded percent*
+:::
+
+::: {.lock}
+### Lock 2: The Ninetieth
+
+Find the **90th percentile** of the consultant's model, the threshold with 90 percent of readings falling below it. Round to the nearest tenth of a mg/L.
+
+*Lock answer: The digit in the tenths place of the rounded reading*
+:::
+
+::: {.lock}
+### Lock 3: Above Six and a Half
+
+Find the probability that a well reads **more than 6.5 mg/L** under the consultant's model. Round to the nearest whole percent.
+
+*Lock answer: The rounded percentage*
+:::
+
+::: {.lock}
+### Lock 4: How Many in 100,000?
+
+Under the consultant's model, how many of 100,000 wells would be expected to read **above 10 mg/L**? Round to the nearest whole number.
+
+*Lock answer: The expected number of wells*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Your second note:** The consultant's standard deviation is 1.5 mg/L, but the county's full file has a standard deviation of 2.0 mg/L. The narrower model came from the submitted wells, and those wells are missing their highest readings. A model fit to trimmed data will always make the tail look too thin.
+
+Exit code **3695** opens the final file.
+:::
+
+:::

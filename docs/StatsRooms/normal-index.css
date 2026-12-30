@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Source+Serif+4:wght@400;600&display=swap');
+
+/* Landing page for The Quiet Well: a dim field notebook over groundwater.
+   Scoped to the index room so the rest of the site is unaffected. */
+body:has(#room[data-theme="index"]) {
+  --paper: #efe6cf; --ink: #2d2a20; --well: #6fb3a8; --rust: #b5542f; --reed: #7d8f4e;
+  background:
+    radial-gradient(ellipse at 80% 10%, rgba(111,179,168,0.18), transparent 50%),
+    linear-gradient(180deg, #1b241a 0%, #0c110b 100%) fixed;
+  color: var(--paper);
+  font-family: 'Source Serif 4', serif;
+  font-size: 1.12rem;
+  min-height: 100vh;
+}
+
+body:has(#room[data-theme="index"])::before {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background-image: repeating-linear-gradient(0deg, rgba(239,230,207,0.03) 0 1px, transparent 1px 28px);
+}
+
+#room { position: relative; z-index: 1; max-width: 46rem; margin: 2rem auto; padding: 2rem 2.4rem;
+  background: rgba(239,230,207,0.04); border: 1px solid rgba(239,230,207,0.18); border-radius: 6px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.45); }
+
+body:has(#room[data-theme="index"]) .quarto-title-block { background: none; border: none; }
+body:has(#room[data-theme="index"]) .quarto-title-block .title {
+  font-family: 'Alegreya SC', serif; font-size: 3rem; color: var(--well);
+  text-shadow: 0 0 18px rgba(111,179,168,0.45); letter-spacing: 0.02em;
+}
+body:has(#room[data-theme="index"]) .quarto-title-block .subtitle {
+  font-family: 'Source Serif 4', serif; font-style: italic; color: #c9c09a; font-size: 1.2rem;
+}
+
+body:has(#room[data-theme="index"]) .room-link {
+  display: block; margin: 1rem 0; padding: 0.9rem 1.2rem;
+  border-left: 4px solid var(--well); background: rgba(0,0,0,0.25);
+  color: var(--paper); text-decoration: none; font-family: 'Alegreya SC', serif; font-size: 1.25rem;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+body:has(#room[data-theme="index"]) .room-link:nth-of-type(2) { border-left-color: var(--reed); }
+body:has(#room[data-theme="index"]) .room-link:nth-of-type(3) { border-left-color: var(--rust); }
+body:has(#room[data-theme="index"]) .room-link:hover {
+  transform: translateX(6px); background: rgba(111,179,168,0.12); color: #fff;
+}
+body:has(#room[data-theme="index"]) p { line-height: 1.6; }

@@ -1,6 +1,6 @@
 ---
 title: "Case File 2: The Lucky Seven Audit"
-subtitle: "Discrete Probability · Level 2 (Expected)"
+subtitle: "Discrete Probability · Level 2"
 format:
   html:
     css: discrete-prob-rooms.css

@@ -1,0 +1,72 @@
+---
+title: "Case File 1: The Sick Herd"
+subtitle: "Normal Distribution · Level 1"
+format:
+  html:
+    css: normal-rooms.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="field" data-code="3485" data-gate=""}
+
+::: {.intro}
+Dr. Lorna Pike, a local veterinarian, has treated three dairy herds this month for methemoglobinemia, a blood disorder that high-nitrate water can cause in cattle. The worst case is Hal Brody's herd. His well sits downhill from the Ridgeline Poultry spray field. The county has tested 60 wells, and their readings follow a normal model with mean 4.0 mg/L and standard deviation 2.0 mg/L. The federal drinking-water limit is 10 mg/L. Every lock below uses that model.
+:::
+
+::: {.lock}
+### Lock 1: How Far Out?
+
+Hal's well reads 10 mg/L. Find its z-score against the county model.
+
+*Lock answer: The singles digit of the z-score*
+:::
+
+::: {.lock}
+### Lock 2: Below Six
+
+Find the probability that a county well reads **less than 6 mg/L**. Round to the nearest whole percent.
+
+*Lock answer: The singles digit of the rounded percent*
+:::
+
+::: {.lock}
+### Lock 3: Within One
+
+Find the probability that a county well reads **between 2 and 6 mg/L**, which is within one standard deviation of the mean. Round to the nearest whole percent.
+
+*Lock answer: The singles digit of the rounded percent*
+:::
+
+::: {.lock}
+### Lock 4: Within Two
+
+Find the probability that a county well reads **between 0 and 8 mg/L**, which is within two standard deviations of the mean. Round to the nearest whole percent.
+
+*Lock answer: The singles digit of the rounded percent*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Your first note:** Hal's well is three standard deviations above the county mean. A normal model puts only about 0.1 percent of wells that far out, and Hal's is not the only high reading in the file. The nitrate is not background. Something is causing these elevated nitrate levels in the water.
+
+Exit code **3485** opens the next file.
+:::
+
+:::
