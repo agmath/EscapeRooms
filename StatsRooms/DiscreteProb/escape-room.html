@@ -2,6 +2,9 @@
 (function () {
   const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
   
+  const room = document.getElementById('room');
+  if (!room) return;
+  
   (function () {
   const el = document.querySelector('.tally-count');
   if (!el || !COUNTER_URL) return;
