@@ -10,9 +10,13 @@ format:
 
 ::: {#room data-theme="board" data-code="4154" data-gate="2865" data-room="StackedOdds2"}
 
-::: {.intro}
-The Lucky Seven slots are advertised to hit a bonus on about 1 in 20 pulls. You receive a sample of 30 pulls from the slot floor. Devin Hale's log shows a handful of bonuses, and the slots are quiet. Every lock in this room uses the same rule: the answer is the ones digit of the calculated probability, rounded to the nearest whole percent.
-:::
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="StackedOdds2">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
 
 ```{=html}
 <section id="gate" class="gate-box">
@@ -29,6 +33,10 @@ The Lucky Seven slots are advertised to hit a bonus on about 1 in 20 pulls. You 
   <p id="gate-msg" aria-live="polite"></p>
 </section>
 ```
+
+::: {.intro}
+The Lucky Seven slots are advertised to hit a bonus on about 1 in 20 pulls. You receive a sample of 30 pulls from the slot floor. Devin Hale's log shows a handful of bonuses, and the slots are quiet. Every lock in this room uses the same rule: the answer is the ones digit of the calculated probability, rounded to the nearest whole percent.
+:::
 
 ::: {.lock}
 ### Lock 1: One Bonus

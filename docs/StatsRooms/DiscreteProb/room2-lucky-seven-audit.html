@@ -65,8 +65,10 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div id="room" data-theme="board" data-code="4154" data-gate="2865" data-room="StackedOdds2">
-<div class="intro">
-<p>The Lucky Seven slots are advertised to hit a bonus on about 1 in 20 pulls. You receive a sample of 30 pulls from the slot floor. Devin Hale’s log shows a handful of bonuses, and the slots are quiet. Every lock in this room uses the same rule: the answer is the ones digit of the calculated probability, rounded to the nearest whole percent.</p>
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="StackedOdds2">—</span>
+  <span class="tally-label">times</span>
 </div>
 <section id="gate" class="gate-box">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
@@ -81,6 +83,9 @@ ul.task-list li input[type="checkbox"] {
   <button id="gate-btn" type="button">Open the door</button>
   <p id="gate-msg" aria-live="polite"></p>
 </section>
+<div class="intro">
+<p>The Lucky Seven slots are advertised to hit a bonus on about 1 in 20 pulls. You receive a sample of 30 pulls from the slot floor. Devin Hale’s log shows a handful of bonuses, and the slots are quiet. Every lock in this room uses the same rule: the answer is the ones digit of the calculated probability, rounded to the nearest whole percent.</p>
+</div>
 <section id="lock-1-one-bonus" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-1-one-bonus">Lock 1: One Bonus</h3>
 <p>Find the probability of <strong>exactly one</strong> bonus in 30 spins, where each spin has a 1 in 20 chance of a bonus. Round to the nearest whole percent.</p>
@@ -124,9 +129,10 @@ ul.task-list li input[type="checkbox"] {
 </main>
 <!-- /main column -->
 <script>
-(function () {
   const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
   
+(function () {
+
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -219,6 +225,16 @@ ul.task-list li input[type="checkbox"] {
     }
     setTimeout(() => { confetti.innerHTML = ''; }, 6000);
   }
+})();
+
+(function () {
+  const el = document.querySelector('.tally-count');
+  if (!el) return;
+  const room = el.dataset.room;
+  fetch(COUNTER_URL)
+    .then(r => r.json())
+    .then(counts => { el.textContent = (counts[room] ?? 0); })
+    .catch(err => { el.textContent = '×?'; console.error('Tally fetch failed:', err); });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

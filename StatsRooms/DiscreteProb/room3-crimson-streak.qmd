@@ -10,9 +10,13 @@ format:
 
 ::: {#room data-theme="archive" data-code="9633" data-gate="4154" data-room="StackedOdds3"}
 
-::: {.intro}
-The Crimson table logged 16 reds in a 20-spin window. The Gaming Commission received a referral from floor management after a VIP patron, Richard Calloway, complained about losing at the table, and the referral included the streak. Your job is to investigate whether a streak like this is consistent with a fair wheel, where P(red) = 18/38.
-:::
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="StackedOdds3">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
 
 ```{=html}
 <section id="gate" class="gate-box">
@@ -29,6 +33,10 @@ The Crimson table logged 16 reds in a 20-spin window. The Gaming Commission rece
   <p id="gate-msg" aria-live="polite"></p>
 </section>
 ```
+
+::: {.intro}
+The Crimson table logged 16 reds in a 20-spin window. The Gaming Commission received a referral from floor management after a VIP patron, Richard Calloway, complained about losing at the table, and the referral included the streak. Your job is to investigate whether a streak like this is consistent with a fair wheel, where P(red) = 18/38.
+:::
 
 ::: {.lock}
 ### Lock 1: Locked in

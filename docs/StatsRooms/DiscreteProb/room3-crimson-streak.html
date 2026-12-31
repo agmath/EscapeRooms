@@ -94,8 +94,10 @@ window.Quarto = {
 
 
 <div id="room" data-theme="archive" data-code="9633" data-gate="4154" data-room="StackedOdds3">
-<div class="intro">
-<p>The Crimson table logged 16 reds in a 20-spin window. The Gaming Commission received a referral from floor management after a VIP patron, Richard Calloway, complained about losing at the table, and the referral included the streak. Your job is to investigate whether a streak like this is consistent with a fair wheel, where P(red) = 18/38.</p>
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="StackedOdds3">—</span>
+  <span class="tally-label">times</span>
 </div>
 <section id="gate" class="gate-box">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
@@ -110,6 +112,9 @@ window.Quarto = {
   <button id="gate-btn" type="button">Open the door</button>
   <p id="gate-msg" aria-live="polite"></p>
 </section>
+<div class="intro">
+<p>The Crimson table logged 16 reds in a 20-spin window. The Gaming Commission received a referral from floor management after a VIP patron, Richard Calloway, complained about losing at the table, and the referral included the streak. Your job is to investigate whether a streak like this is consistent with a fair wheel, where P(red) = 18/38.</p>
+</div>
 <section id="lock-1-locked-in" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-1-locked-in">Lock 1: Locked in</h3>
 <p>Find the probability of at least 10 spins settling on red, but no more than 16 out of 20 roulette games. As a reminder, on a single spin, <span class="math inline">\(P\left(\text{red}\right) = 18/38\)</span>.</p>
@@ -155,9 +160,10 @@ window.Quarto = {
 </main>
 <!-- /main column -->
 <script>
-(function () {
   const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
   
+(function () {
+
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -250,6 +256,16 @@ window.Quarto = {
     }
     setTimeout(() => { confetti.innerHTML = ''; }, 6000);
   }
+})();
+
+(function () {
+  const el = document.querySelector('.tally-count');
+  if (!el) return;
+  const room = el.dataset.room;
+  fetch(COUNTER_URL)
+    .then(r => r.json())
+    .then(counts => { el.textContent = (counts[room] ?? 0); })
+    .catch(err => { el.textContent = '×?'; console.error('Tally fetch failed:', err); });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
