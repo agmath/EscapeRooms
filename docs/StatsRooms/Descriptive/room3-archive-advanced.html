@@ -20,6 +20,40 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -116,6 +150,17 @@ window.Quarto = {
 <p>Dana’s last file was sealed in the archive. It seems that she was investigating the 23 year old credit union member with the erroneous $3,000,000 loan. She found several other loans given to the same individual. Access Dana’s file using one of the methods below.</p>
 <p><a href="https://docs.google.com/spreadsheets/d/1dMF2IjVZPunSpZjG8LD_6cryATO2_TgTGnQ9UJVDs6k/copy">Make a copy of the loans data in your Google Drive</a></p>
 <p><a href="https://docs.google.com/spreadsheets/d/1dMF2IjVZPunSpZjG8LD_6cryATO2_TgTGnQ9UJVDs6k/export?format=xlsx">Download the loans data as Excel (.xlsx)</a></p>
+<p>If you’re using R, then the code below will read the data directly into your R session – just copy, paste, and run it.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(readr)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>sheet_id <span class="ot">&lt;-</span> <span class="st">"1ALlQCvyrgKai_ytNMXMYRBRbQP-VJEwKKelZNqgK2pY"</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>base_url <span class="ot">&lt;-</span> <span class="fu">paste0</span>(<span class="st">"https://docs.google.com/spreadsheets/d/"</span>, sheet_id, <span class="st">"/export?format=csv"</span>)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>active_loans <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"https://docs.google.com/spreadsheets/d/1ALlQCvyrgKai_ytNMXMYRBRbQP-VJEwKKelZNqgK2pY/export?format=csv&amp;gid=0"</span>)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>application_history <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"https://docs.google.com/spreadsheets/d/1ALlQCvyrgKai_ytNMXMYRBRbQP-VJEwKKelZNqgK2pY/export?format=csv&amp;gid=1402195615"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
 <p>Examine the information that Dana compiled to complete her investigation.</p>
 </div>
 <section id="lock-1-the-missing-record" class="level3 lock">

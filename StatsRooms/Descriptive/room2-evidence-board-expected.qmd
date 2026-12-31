@@ -41,6 +41,18 @@ The chief has asked you to investigate Dana's loan file for the last month for a
 
 [Download the loans data as Excel (.xlsx)](https://docs.google.com/spreadsheets/d/1dMF2IjVZPunSpZjG8LD_6cryATO2_TgTGnQ9UJVDs6k/export?format=xlsx)
 
+If you're using R, then the code below will read the data directly into your R session -- just copy, paste, and run it.
+
+```{r}
+#| echo: true
+#| eval: false
+
+# Install once if needed: install.packages("readr")
+library(readr)
+
+crooked <- read_csv("https://docs.google.com/spreadsheets/d/1dMF2IjVZPunSpZjG8LD_6cryATO2_TgTGnQ9UJVDs6k/export?format=csv")
+```
+
 Everyone on the audit team has said that everything looks "about normal". Pin down what is actually going on.
 :::
 

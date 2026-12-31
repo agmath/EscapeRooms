@@ -41,6 +41,22 @@ Dana's last file was sealed in the archive. It seems that she was investigating 
 
 [Download the loans data as Excel (.xlsx)](https://docs.google.com/spreadsheets/d/1dMF2IjVZPunSpZjG8LD_6cryATO2_TgTGnQ9UJVDs6k/export?format=xlsx)
 
+If you're using R, then the code below will read the data directly into your R session -- just copy, paste, and run it.
+
+```{r}
+#| echo: true
+#| eval: false
+
+library(readr)
+
+sheet_id <- "1ALlQCvyrgKai_ytNMXMYRBRbQP-VJEwKKelZNqgK2pY"
+base_url <- paste0("https://docs.google.com/spreadsheets/d/", sheet_id, "/export?format=csv")
+
+active_loans <- read_csv("https://docs.google.com/spreadsheets/d/1ALlQCvyrgKai_ytNMXMYRBRbQP-VJEwKKelZNqgK2pY/export?format=csv&gid=0")
+
+application_history <- read_csv("https://docs.google.com/spreadsheets/d/1ALlQCvyrgKai_ytNMXMYRBRbQP-VJEwKKelZNqgK2pY/export?format=csv&gid=1402195615")
+```
+
 Examine the information that Dana compiled to complete her investigation.
 :::
 
