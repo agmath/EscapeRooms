@@ -34,6 +34,35 @@ ul.task-list li input[type="checkbox"] {
 <link href="room2-underfill-audit_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="room2-underfill-audit_files/libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="short-weight-rooms.css">
 </head>
@@ -64,7 +93,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div id="room" data-theme="audit" data-code="7284" data-gate="1372" data-room="ShortWeight2">
+<div id="room" data-theme="audit" data-code="7289" data-gate="1377" data-room="ShortWeight2">
 <div class="tally">
   <span class="tally-label">This room completed</span>
   <span class="tally-count" data-room="ShortWeight2">—</span>
@@ -84,23 +113,27 @@ ul.task-list li input[type="checkbox"] {
   <p id="gate-msg" aria-live="polite"></p>
 </section>
 <div class="intro">
-<p>Corvane’s own policy allows no more than 2 percent of bottles to be underfilled. The monthly audit draws a random sample of 400 bottles and counts the underfilled ones. Assume the true underfill rate is 2 percent. For a sample proportion p̂, the standard error is the square root of p(1 − p) divided by n.&nbsp;Use the normal approximation for every lock.</p>
+<p>Corvane’s own policy allows no more than 2 percent of bottles to be underfilled. The monthly audit draws a random sample of 400 bottles and counts the underfilled ones. Assume the true underfill rate is 2 percent.</p>
 </div>
 <section id="lock-1-proportion-noise" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-1-proportion-noise">Lock 1: Proportion Noise</h3>
-<p>Find the standard error of the sample proportion for n = 400 and p = 0.02. Express it in percentage points, round to the nearest tenth, and enter the tenths digit.</p>
+<p>Find the standard error of the sample proportion for a random sample of 400 bottles of <em>Clockaway</em>, with an assumed underfill rate of 2%. Express the standard error in percentage points and round it to the nearest tenth.</p>
+<p><em>Lock answer: The tenths digit of the standard error</em></p>
 </section>
 <section id="lock-2-the-audit-count" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-2-the-audit-count">Lock 2: The Audit Count</h3>
 <p>This month’s audit found 14 underfilled bottles out of 400. Find how many standard errors the observed proportion sits above 2 percent. Round to the nearest whole number.</p>
+<p><em>Lock answer: The rounded number of standard errors above the internal requirement</em></p>
 </section>
 <section id="lock-3-above-three-percent" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-3-above-three-percent">Lock 3: Above Three Percent</h3>
-<p>Assuming the true rate is 2 percent, find the probability that the sample proportion exceeds <strong>3 percent</strong>. Round to the nearest whole percent and enter the ones digit.</p>
+<p>Assuming the true rate is 2 percent, find the probability that the sample proportion exceeds <strong>3 percent</strong>. Round to the nearest whole percent.</p>
+<p><em>Lock answer: The singles digit of the rounded percent</em></p>
 </section>
 <section id="lock-4-samples-needed" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-4-samples-needed">Lock 4: Samples Needed</h3>
-<p>For a batch average with σ = 6 mL, how many bottles would you need so that the standard error is <strong>0.5 mL</strong>? Enter the ones digit.</p>
+<p>For a batch average with <span class="math inline">\(\sigma = 6\)</span> mL, how many bottles would you need so that the standard error is reduced to <strong>0.5 mL</strong>?</p>
+<p><em>Lock answer: The sum of the digits in the required sample size</em></p>
 </section>
 <section id="vault" class="vault">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>

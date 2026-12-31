@@ -64,7 +64,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div id="room" data-theme="hearing" data-code="7258" data-gate="7284" data-room="ShortWeight3">
+<div id="room" data-theme="hearing" data-code="7598" data-gate="7289" data-room="ShortWeight3">
 <div class="tally">
   <span class="tally-label">This room completed</span>
   <span class="tally-count" data-room="ShortWeight3">—</span>
@@ -84,23 +84,27 @@ ul.task-list li input[type="checkbox"] {
   <p id="gate-msg" aria-live="polite"></p>
 </section>
 <div class="intro">
-<p>Corvane’s QA manager, Brent Tolliver, has defended the line with batch averages pulled from the day shift. Those samples support the claim that the line is on target at 500 mL. The night-shift raw logs, kept by operator Marisol Vega, tell a different story. Use the labeled mean of 500 mL and σ = 6 mL for each lock unless the lock says otherwise.</p>
+<p>Corvane’s fill line manager, Brent Tolliver, has defended the line with batch averages pulled from the day shift. Those samples support the claim that the line is on target at 500 mL. The night-shift raw logs, kept by operator Marisol Vega, tell a different story. Use the labeled mean of 500 mL and a standard deviation in fill volume of 6 mL for each lock unless the lock says otherwise.</p>
 </div>
 <section id="lock-1-the-flag-line" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-1-the-flag-line">Lock 1: The Flag Line</h3>
-<p>The inspector flags a batch only if its average falls so low that it would occur <strong>1 percent of the time</strong> on a line at 500 mL. For batches of 36, find that cutoff in mL. Round to the nearest tenth and enter the tenths digit.</p>
+<p>The line managers flag a batch only if its average falls so low that it would occur <strong>1 percent of the time or less</strong> on a line filling at a true average of 500 mL. For batches of 36, find that cutoff in mL. Round to the nearest tenth.</p>
+<p><em>Lock answer: The tenths digit of the rounded cutoff in mL</em></p>
 </section>
 <section id="lock-2-four-batches" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-2-four-batches">Lock 2: Four Batches</h3>
-<p>Four independent batches of 36 bottles are combined into one average over 144 bottles. Find the probability that this combined average falls <strong>below 499 mL</strong>. Round to the nearest whole percent and enter the ones digit.</p>
+<p>Four independent batches of 36 bottles are combined into one average over 144 bottles. Find the probability that this combined average falls <strong>below 499 mL</strong>. Round to the nearest tenth of a percent.</p>
+<p><em>Lock answer: The sum of the digits in the rounded percent</em></p>
 </section>
 <section id="lock-3-two-sides" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-3-two-sides">Lock 3: Two Sides</h3>
-<p>Using the sample proportion model from the underfill audit (true rate 2 percent, n = 400), find the probability that the sample proportion differs from 2 percent by <strong>more than 1 percentage point in either direction</strong>. Round to the nearest whole percent and enter the ones digit.</p>
+<p>Using the sample proportion model from the underfill audit (a true underfill rate of 2% and a random sample of 400 bottles), find the probability that the sample proportion differs from 2 percent by <strong>more than 1 percentage point in either direction</strong>. Round to the nearest tenth of a percent.</p>
+<p><em>Lock answer: The sum of the digits in the rounded percentage</em></p>
 </section>
 <section id="lock-4-the-whole-line" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-4-the-whole-line">Lock 4: The Whole Line</h3>
-<p>The day-shift batches average 500.6 mL. The night-shift batches average 497.0 mL. Assume equal numbers of batches from each shift. Find the average of the two shift means, round to the nearest tenth, and enter the tenths digit.</p>
+<p>The day-shift batches average 500.6 mL. The night-shift batches average 497.0 mL. Assume equal numbers of batches from each shift. Find the average of the two shift means, round to the nearest tenth of a mL.</p>
+<p><em>Lock answer: The tenths digit of the average</em></p>
 </section>
 <section id="vault" class="vault">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
@@ -117,9 +121,10 @@ ul.task-list li input[type="checkbox"] {
   <div id="confetti" aria-hidden="true"></div>
 </section>
 <div class="reveal">
-<p><strong>Your final note:</strong> Sampling from one shift breaks the assumption under the Central Limit Theorem. The theorem says that averages of random samples settle into a predictable pattern. Brent’s batches were not random draws from the line. They were taken from the day shift, which was calibrated, and the night shift was left out. Marisol’s logs show the whole line averaging about 498.8 mL, well below the label.</p>
-<p>Brent’s QA sheets are now sealed alongside Marisol’s raw logs. The pattern is the evidence: the averages look reassuring only because the sample was chosen to look that way.</p>
-<p>Exit code <strong>7258</strong> completes the case file.</p>
+<p><strong>Your final note:</strong> Sampling from one shift breaks the random and representative assumptions under the Central Limit Theorem. The theorem says that averages of random samples settle into a predictable pattern. Brent’s batches were not random draws from the line. They were taken from the day shift, which was calibrated, and the night shift was left out. Marisol’s logs show the whole line averaging about 498.8 mL, well below the label.</p>
+<p>You’ve uncovered a systemic issue in quality assurance at <em>Corvane</em> and implemented a plan to correct it. The night shift operations will be re-calibrated and Marisol will be given appropriate training on fill line operations – it turned out she was never trained on this aspect of her job at on-boarding. This was an HR oversight that will be corrected moving forward. Brent realizes now that his sampling method was a <em>convenience</em> sample that wasn’t representative of the full population of filled <em>Clockaway</em> bottles. He’s now working with both day and night shift operators to randomly sample fills from both shifts.</p>
+<p>Good work!</p>
+<p>Exit code <strong>7598</strong> completes the case file.</p>
 </div>
 </div>
 

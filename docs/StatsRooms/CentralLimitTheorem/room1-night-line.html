@@ -64,30 +64,34 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div id="room" data-theme="bottling" data-code="1372" data-gate="" data-room="ShortWeight1">
+<div id="room" data-theme="bottling" data-code="1377" data-gate="" data-room="ShortWeight1">
 <div class="tally">
   <span class="tally-label">This room completed</span>
   <span class="tally-count" data-room="ShortWeight1">—</span>
   <span class="tally-label">times</span>
 </div>
 <div class="intro">
-<p>Corvane Beverage Co.&nbsp;labels all bottles coming off of filling Line 3 as containing 500 mL. The company’s QA sheets record the average fill of each batch of 36 bottles from Line 3. Calibration records show that individual fill volumes on this line have a standard deviation of 6 mL. Assume the line is on target, with a true mean of 500 mL, and use the Central Limit Theorem to judge each batch average.</p>
+<p>Corvane Pharmaceuticals labels all of its bottles of <em>Clockaway</em> coming off of filling Line 3 as containing 500 mL of the liquid medication. Your QA sheets record the average fill of each batch of 36 bottles from that filling line. Calibration records show that individual fill volumes on this line have a standard deviation of 6 mL. Corvane’s engineers aim to keep their average fill a little above the labeled amount, so that normal variation rarely pushes a batch average below 500 mL. For these locks, assume the average fill sits exactly at the 500 mL indicated on the label. This is the reference case for judging each batch average.</p>
 </div>
 <section id="lock-1-the-standard-error" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-1-the-standard-error">Lock 1: The Standard Error</h3>
-<p>Find the standard error of the average of a batch of 36 bottles. Enter the whole number.</p>
+<p>Find the standard error of the average of a batch of 36 bottles.</p>
+<p><em>Lock answer: The standard error, in mL</em></p>
 </section>
 <section id="lock-2-how-far-below" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-2-how-far-below">Lock 2: How Far Below</h3>
-<p>A batch average of 497 mL is returned by the QA sheet. Find how many standard errors it sits below the labeled 500 mL. Enter the whole number.</p>
+<p>A batch average of 497 mL is returned by the QA sheet. Find how many standard errors it sits below the labeled 500 mL.</p>
+<p><em>Lock answer: The number of standard errors below the mean</em></p>
 </section>
 <section id="lock-3-below-498.5" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-3-below-498.5">Lock 3: Below 498.5</h3>
-<p>Find the probability that a batch average falls <strong>below 498.5 mL</strong>. Round to the nearest whole percent and enter the ones digit.</p>
+<p>Find the probability that a batch average falls <strong>below 498.5 mL</strong>. Round to the nearest whole percent.</p>
+<p><em>Lock answer: The singles digit of the rounded percent</em></p>
 </section>
-<section id="lock-4-above-502" class="level3 lock">
-<h3 class="anchored" data-anchor-id="lock-4-above-502">Lock 4: Above 502</h3>
-<p>Find the probability that a batch average falls <strong>above 502 mL</strong>. Round to the nearest whole percent and enter the ones digit.</p>
+<section id="lock-4-expected-underfills" class="level3 lock">
+<h3 class="anchored" data-anchor-id="lock-4-expected-underfills">Lock 4: Expected Underfills</h3>
+<p>Find the expected number of 36-bottle batches of <em>Clockaway</em>, out of every 100 batches filled, to contain an average fill below 498.5 mL. Round to the nearest batch.</p>
+<p><em>Lock answer: The expected number of underfilled batches</em></p>
 </section>
 <section id="vault" class="vault">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
@@ -104,8 +108,8 @@ ul.task-list li input[type="checkbox"] {
   <div id="confetti" aria-hidden="true"></div>
 </section>
 <div class="reveal">
-<p><strong>Your first note:</strong> Batch averages below 498.5 should turn up only a handful of times in a hundred, even on a line that is exactly on target. Corvane’s batch log has far more of them than that, and they cluster on the same shifts. A line on target does not produce that pattern by chance.</p>
-<p>Exit code <strong>1372</strong> opens the next file.</p>
+<p><strong>Your first note:</strong> Batch averages below 498.5 should turn up only about six or seven times in a hundred, even on a line that is exactly on target. Corvane’s batch log has far more of them than that, and they cluster on the same shifts. A line on target does not produce that reliable pattern by chance.</p>
+<p>Exit code <strong>1377</strong> opens the next file.</p>
 </div>
 </div>
 

@@ -8,7 +8,7 @@ format:
     toc: false
 ---
 
-::: {#room data-theme="hearing" data-code="7258" data-gate="7284" data-room="ShortWeight3"}
+::: {#room data-theme="hearing" data-code="7598" data-gate="7289" data-room="ShortWeight3"}
 
 ```{=html}
 <div class="tally">
@@ -35,31 +35,39 @@ format:
 ```
 
 ::: {.intro}
-Corvane's QA manager, Brent Tolliver, has defended the line with batch averages pulled from the day shift. Those samples support the claim that the line is on target at 500 mL. The night-shift raw logs, kept by operator Marisol Vega, tell a different story. Use the labeled mean of 500 mL and σ = 6 mL for each lock unless the lock says otherwise.
+Corvane's fill line manager, Brent Tolliver, has defended the line with batch averages pulled from the day shift. Those samples support the claim that the line is on target at 500 mL. The night-shift raw logs, kept by operator Marisol Vega, tell a different story. Use the labeled mean of 500 mL and a standard deviation in fill volume of 6 mL for each lock unless the lock says otherwise.
 :::
 
 ::: {.lock}
 ### Lock 1: The Flag Line
 
-The inspector flags a batch only if its average falls so low that it would occur **1 percent of the time** on a line at 500 mL. For batches of 36, find that cutoff in mL. Round to the nearest tenth and enter the tenths digit.
+The line managers flag a batch only if its average falls so low that it would occur **1 percent of the time or less** on a line filling at a true average of 500 mL. For batches of 36, find that cutoff in mL. Round to the nearest tenth.
+
+*Lock answer: The tenths digit of the rounded cutoff in mL*
 :::
 
 ::: {.lock}
 ### Lock 2: Four Batches
 
-Four independent batches of 36 bottles are combined into one average over 144 bottles. Find the probability that this combined average falls **below 499 mL**. Round to the nearest whole percent and enter the ones digit.
+Four independent batches of 36 bottles are combined into one average over 144 bottles. Find the probability that this combined average falls **below 499 mL**. Round to the nearest tenth of a percent.
+
+*Lock answer: The sum of the digits in the rounded percent*
 :::
 
 ::: {.lock}
 ### Lock 3: Two Sides
 
-Using the sample proportion model from the underfill audit (true rate 2 percent, n = 400), find the probability that the sample proportion differs from 2 percent by **more than 1 percentage point in either direction**. Round to the nearest whole percent and enter the ones digit.
+Using the sample proportion model from the underfill audit (a true underfill rate of 2% and a random sample of 400 bottles), find the probability that the sample proportion differs from 2 percent by **more than 1 percentage point in either direction**. Round to the nearest tenth of a percent.
+
+*Lock answer: The sum of the digits in the rounded percentage*
 :::
 
 ::: {.lock}
 ### Lock 4: The Whole Line
 
-The day-shift batches average 500.6 mL. The night-shift batches average 497.0 mL. Assume equal numbers of batches from each shift. Find the average of the two shift means, round to the nearest tenth, and enter the tenths digit.
+The day-shift batches average 500.6 mL. The night-shift batches average 497.0 mL. Assume equal numbers of batches from each shift. Find the average of the two shift means, round to the nearest tenth of a mL.
+
+*Lock answer: The tenths digit of the average*
 :::
 
 ```{=html}
@@ -80,11 +88,13 @@ The day-shift batches average 500.6 mL. The night-shift batches average 497.0 mL
 ```
 
 ::: {.reveal}
-**Your final note:** Sampling from one shift breaks the assumption under the Central Limit Theorem. The theorem says that averages of random samples settle into a predictable pattern. Brent's batches were not random draws from the line. They were taken from the day shift, which was calibrated, and the night shift was left out. Marisol's logs show the whole line averaging about 498.8 mL, well below the label.
+**Your final note:** Sampling from one shift breaks the random and representative assumptions under the Central Limit Theorem. The theorem says that averages of random samples settle into a predictable pattern. Brent's batches were not random draws from the line. They were taken from the day shift, which was calibrated, and the night shift was left out. Marisol's logs show the whole line averaging about 498.8 mL, well below the label.
 
-Brent's QA sheets are now sealed alongside Marisol's raw logs. The pattern is the evidence: the averages look reassuring only because the sample was chosen to look that way.
+You've uncovered a systemic issue in quality assurance at *Corvane* and implemented a plan to correct it. The night shift operations will be re-calibrated and Marisol will be given appropriate training on fill line operations -- it turned out she was never trained on this aspect of her job at on-boarding. This was an HR oversight that will be corrected moving forward. Brent realizes now that his sampling method was a *convenience* sample that wasn't representative of the full population of filled *Clockaway* bottles. He's now working with both day and night shift operators to randomly sample fills from both shifts.
 
-Exit code **7258** completes the case file.
+Good work!
+
+Exit code **7598** completes the case file.
 :::
 
 :::

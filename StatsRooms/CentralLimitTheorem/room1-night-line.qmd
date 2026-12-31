@@ -8,7 +8,7 @@ format:
     toc: false
 ---
 
-::: {#room data-theme="bottling" data-code="1372" data-gate="" data-room="ShortWeight1"}
+::: {#room data-theme="bottling" data-code="1377" data-gate="" data-room="ShortWeight1"}
 
 ```{=html}
 <div class="tally">
@@ -19,31 +19,39 @@ format:
 ```
 
 ::: {.intro}
-Corvane Beverage Co. labels all bottles coming off of filling Line 3 as containing 500 mL. The company's QA sheets record the average fill of each batch of 36 bottles from Line 3. Calibration records show that individual fill volumes on this line have a standard deviation of 6 mL. Assume the line is on target, with a true mean of 500 mL, and use the Central Limit Theorem to judge each batch average.
+Corvane Pharmaceuticals labels all of its bottles of *Clockaway* coming off of filling Line 3 as containing 500 mL of the liquid medication. Your QA sheets record the average fill of each batch of 36 bottles from that filling line. Calibration records show that individual fill volumes on this line have a standard deviation of 6 mL. Corvane's engineers aim to keep their average fill a little above the labeled amount, so that normal variation rarely pushes a batch average below 500 mL. For these locks, assume the average fill sits exactly at the 500 mL indicated on the label. This is the reference case for judging each batch average.
 :::
 
 ::: {.lock}
 ### Lock 1: The Standard Error
 
-Find the standard error of the average of a batch of 36 bottles. Enter the whole number.
+Find the standard error of the average of a batch of 36 bottles.
+
+*Lock answer: The standard error, in mL*
 :::
 
 ::: {.lock}
 ### Lock 2: How Far Below
 
-A batch average of 497 mL is returned by the QA sheet. Find how many standard errors it sits below the labeled 500 mL. Enter the whole number.
+A batch average of 497 mL is returned by the QA sheet. Find how many standard errors it sits below the labeled 500 mL.
+
+*Lock answer: The number of standard errors below the mean*
 :::
 
 ::: {.lock}
 ### Lock 3: Below 498.5
 
-Find the probability that a batch average falls **below 498.5 mL**. Round to the nearest whole percent and enter the ones digit.
+Find the probability that a batch average falls **below 498.5 mL**. Round to the nearest whole percent.
+
+*Lock answer: The singles digit of the rounded percent*
 :::
 
 ::: {.lock}
-### Lock 4: Above 502
+### Lock 4: Expected Underfills
 
-Find the probability that a batch average falls **above 502 mL**. Round to the nearest whole percent and enter the ones digit.
+Find the expected number of 36-bottle batches of *Clockaway*, out of every 100 batches filled, to contain an average fill below 498.5 mL. Round to the nearest batch.
+
+*Lock answer: The expected number of underfilled batches*
 :::
 
 ```{=html}
@@ -64,9 +72,9 @@ Find the probability that a batch average falls **above 502 mL**. Round to the n
 ```
 
 ::: {.reveal}
-**Your first note:** Batch averages below 498.5 should turn up only a handful of times in a hundred, even on a line that is exactly on target. Corvane's batch log has far more of them than that, and they cluster on the same shifts. A line on target does not produce that pattern by chance.
+**Your first note:** Batch averages below 498.5 should turn up only about six or seven times in a hundred, even on a line that is exactly on target. Corvane's batch log has far more of them than that, and they cluster on the same shifts. A line on target does not produce that reliable pattern by chance.
 
-Exit code **1372** opens the next file.
+Exit code **1377** opens the next file.
 :::
 
 :::

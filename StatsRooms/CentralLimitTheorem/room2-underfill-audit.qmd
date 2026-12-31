@@ -8,7 +8,7 @@ format:
     toc: false
 ---
 
-::: {#room data-theme="audit" data-code="7284" data-gate="1372" data-room="ShortWeight2"}
+::: {#room data-theme="audit" data-code="7289" data-gate="1377" data-room="ShortWeight2"}
 
 ```{=html}
 <div class="tally">
@@ -35,31 +35,39 @@ format:
 ```
 
 ::: {.intro}
-Corvane's own policy allows no more than 2 percent of bottles to be underfilled. The monthly audit draws a random sample of 400 bottles and counts the underfilled ones. Assume the true underfill rate is 2 percent. For a sample proportion p̂, the standard error is the square root of p(1 − p) divided by n. Use the normal approximation for every lock.
+Corvane's own policy allows no more than 2 percent of bottles to be underfilled. The monthly audit draws a random sample of 400 bottles and counts the underfilled ones. Assume the true underfill rate is 2 percent.
 :::
 
 ::: {.lock}
 ### Lock 1: Proportion Noise
 
-Find the standard error of the sample proportion for n = 400 and p = 0.02. Express it in percentage points, round to the nearest tenth, and enter the tenths digit.
+Find the standard error of the sample proportion for a random sample of 400 bottles of *Clockaway*, with an assumed underfill rate of 2%. Express the standard error in percentage points and round it to the nearest tenth.
+
+*Lock answer: The tenths digit of the standard error*
 :::
 
 ::: {.lock}
 ### Lock 2: The Audit Count
 
 This month's audit found 14 underfilled bottles out of 400. Find how many standard errors the observed proportion sits above 2 percent. Round to the nearest whole number.
+
+*Lock answer: The rounded number of standard errors above the internal requirement*
 :::
 
 ::: {.lock}
 ### Lock 3: Above Three Percent
 
-Assuming the true rate is 2 percent, find the probability that the sample proportion exceeds **3 percent**. Round to the nearest whole percent and enter the ones digit.
+Assuming the true rate is 2 percent, find the probability that the sample proportion exceeds **3 percent**. Round to the nearest whole percent.
+
+*Lock answer: The singles digit of the rounded percent*
 :::
 
 ::: {.lock}
 ### Lock 4: Samples Needed
 
-For a batch average with σ = 6 mL, how many bottles would you need so that the standard error is **0.5 mL**? Enter the ones digit.
+For a batch average with $\sigma = 6$ mL, how many bottles would you need so that the standard error is reduced to **0.5 mL**?
+
+*Lock answer: The sum of the digits in the required sample size*
 :::
 
 ```{=html}
