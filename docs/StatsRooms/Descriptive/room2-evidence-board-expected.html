@@ -76,7 +76,7 @@ window.Quarto = {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Evidence Board 2: The Outlier</h1>
-<p class="subtitle lead">Descriptive Statistics · Level 2 (Expected)</p>
+<p class="subtitle lead">Descriptive Statistics · Level 2</p>
 </div>
 
 
@@ -93,7 +93,7 @@ window.Quarto = {
 </header>
 
 
-<div id="room" data-theme="board" data-code="1915" data-gate="5469">
+<div id="room" data-theme="board" data-code="1915" data-gate="5469" data-room="CrookedAverage2">
 <section id="gate" class="gate-box">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <h2 class="anchored">The Sealed Door</h2>
@@ -161,6 +161,8 @@ window.Quarto = {
 <!-- /main column -->
 <script>
 (function () {
+  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -236,6 +238,9 @@ window.Quarto = {
     msg.textContent = 'Case cracked! Your exit code is ' + code + '. Keep it: it opens the next file.';
     room.querySelector('#try').disabled = true;
     burst();
+    if (COUNTER_URL && room.dataset.room) {
+  fetch(COUNTER_URL + '?room=' + encodeURIComponent(room.dataset.room)).catch(() => {});
+}
   }
 
   function burst() {

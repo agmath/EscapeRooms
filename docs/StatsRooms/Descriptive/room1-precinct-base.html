@@ -76,7 +76,7 @@ window.Quarto = {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Precinct File 1: The Crooked Average</h1>
-<p class="subtitle lead">Descriptive Statistics · Level 1 (Base)</p>
+<p class="subtitle lead">Descriptive Statistics · Level 1</p>
 </div>
 
 
@@ -93,7 +93,7 @@ window.Quarto = {
 </header>
 
 
-<div id="room" data-theme="precinct" data-code="5469" data-gate="">
+<div id="room" data-theme="precinct" data-code="5469" data-gate="" data-room="CrookedAverage1">
 <div class="intro">
 <p>Harbor Credit Union’s audit is tomorrow morning. Dana Reyes, the analyst who flagged strange loan records, has vanished. Her last note on the case board reads only: <em>“The average is lying.”</em> Start with the basics: the applicant sheet and the loan amounts she left behind.</p>
 </div>
@@ -147,6 +147,8 @@ window.Quarto = {
 <!-- /main column -->
 <script>
 (function () {
+  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -222,6 +224,9 @@ window.Quarto = {
     msg.textContent = 'Case cracked! Your exit code is ' + code + '. Keep it: it opens the next file.';
     room.querySelector('#try').disabled = true;
     burst();
+    if (COUNTER_URL && room.dataset.room) {
+  fetch(COUNTER_URL + '?room=' + encodeURIComponent(room.dataset.room)).catch(() => {});
+}
   }
 
   function burst() {

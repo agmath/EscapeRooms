@@ -15,5 +15,6 @@ If you're feeling good about our course content and want to skip straight to pro
 [Descriptive Statistics](DescriptiveIndex.html){.room-link}
 [Discrete Probability](DiscreteProbIndex.html){.room-link}
 [The Normal Distribution](NormalIndex.html){.room-link}
+[The Central Limit Theorem](CentralLimitTheoremIndex.html){.room-link}
 
 :::

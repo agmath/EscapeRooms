@@ -1,6 +1,6 @@
 ---
 title: "Precinct File 1: The Crooked Average"
-subtitle: "Descriptive Statistics · Level 1 (Base)"
+subtitle: "Descriptive Statistics · Level 1"
 format:
   html:
     css: descriptive-stats.css
@@ -8,7 +8,7 @@ format:
     toc: false
 ---
 
-::: {#room data-theme="precinct" data-code="5469" data-gate=""}
+::: {#room data-theme="precinct" data-code="5469" data-gate="" data-room="CrookedAverage1"}
 
 ::: {.intro}
 Harbor Credit Union's audit is tomorrow morning. Dana Reyes, the analyst who flagged strange loan records, has vanished. Her last note on the case board reads only: *"The average is lying."* Start with the basics: the applicant sheet and the loan amounts she left behind.

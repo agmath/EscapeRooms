@@ -1,6 +1,6 @@
 ---
 title: "The Archive 3: The Vanishing Record"
-subtitle: "Descriptive Statistics · Level 3 (Advanced)"
+subtitle: "Descriptive Statistics · Level 3"
 format:
   html:
     css: descriptive-stats.css
@@ -8,7 +8,7 @@ format:
     toc: false
 ---
 
-::: {#room data-theme="archive" data-code="9758" data-gate="1915"}
+::: {#room data-theme="archive" data-code="9758" data-gate="1915" data-room="CrookedAverage3"}
 
 ```{=html}
 <section id="gate" class="gate-box">

@@ -1,0 +1,20 @@
+---
+title: "The Short Weight"
+subtitle: "Central Limit Theorem: a three-file case at Corvane Beverage Co."
+format:
+  html:
+    css: clt-index.css
+    toc: false
+---
+
+::: {#room data-theme="index" data-code="" data-gate=""}
+
+You've been assigned by the state's Weights and Measures Bureau to check a bottler's claim that every 500 mL bottle holds what the label says. The company's batch averages look fine. Your job is to ask whether those batch averages are fair evidence. Work through the three files in order. Each file's exit code opens the next.
+
+[File 1: The Line 3 Averages](CentralLimitTheorem/room1-night-line.html){.room-link data-case="01"}
+
+[File 2: The Underfill Audit](CentralLimitTheorem/room2-underfill-audit.html){.room-link data-case="02"}
+
+[File 3: The Day-Shift Sample](CentralLimitTheorem/room3-day-shift-only.html){.room-link data-case="03"}
+
+:::

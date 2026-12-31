@@ -1,0 +1,64 @@
+---
+title: "Case File 1: The Line 3 Averages"
+subtitle: "Central Limit Theorem · Level 1"
+format:
+  html:
+    css: short-weight-rooms.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="bottling" data-code="1372" data-gate="" data-room="ShortWeight1"}
+
+::: {.intro}
+Corvane Beverage Co. labels all bottles coming off of filling Line 3 as containing 500 mL. The company's QA sheets record the average fill of each batch of 36 bottles from Line 3. Calibration records show that individual fill volumes on this line have a standard deviation of 6 mL. Assume the line is on target, with a true mean of 500 mL, and use the Central Limit Theorem to judge each batch average.
+:::
+
+::: {.lock}
+### Lock 1: The Standard Error
+
+Find the standard error of the average of a batch of 36 bottles. Enter the whole number.
+:::
+
+::: {.lock}
+### Lock 2: How Far Below
+
+A batch average of 497 mL is returned by the QA sheet. Find how many standard errors it sits below the labeled 500 mL. Enter the whole number.
+:::
+
+::: {.lock}
+### Lock 3: Below 498.5
+
+Find the probability that a batch average falls **below 498.5 mL**. Round to the nearest whole percent and enter the ones digit.
+:::
+
+::: {.lock}
+### Lock 4: Above 502
+
+Find the probability that a batch average falls **above 502 mL**. Round to the nearest whole percent and enter the ones digit.
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Your first note:** Batch averages below 498.5 should turn up only a handful of times in a hundred, even on a line that is exactly on target. Corvane's batch log has far more of them than that, and they cluster on the same shifts. A line on target does not produce that pattern by chance.
+
+Exit code **1372** opens the next file.
+:::
+
+:::

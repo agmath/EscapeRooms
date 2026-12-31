@@ -93,7 +93,7 @@ window.Quarto = {
 </header>
 
 
-<div id="room" data-theme="archive" data-code="9633" data-gate="4154">
+<div id="room" data-theme="archive" data-code="9633" data-gate="4154" data-room="StackedOdds3">
 <div class="intro">
 <p>The Crimson table logged 16 reds in a 20-spin window. The Gaming Commission received a referral from floor management after a VIP patron, Richard Calloway, complained about losing at the table, and the referral included the streak. Your job is to investigate whether a streak like this is consistent with a fair wheel, where P(red) = 18/38.</p>
 </div>
@@ -156,6 +156,8 @@ window.Quarto = {
 <!-- /main column -->
 <script>
 (function () {
+  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -231,6 +233,9 @@ window.Quarto = {
     msg.textContent = 'Case cracked! Your exit code is ' + code + '. Keep it: it opens the next file.';
     room.querySelector('#try').disabled = true;
     burst();
+    if (COUNTER_URL && room.dataset.room) {
+  fetch(COUNTER_URL + '?room=' + encodeURIComponent(room.dataset.room)).catch(() => {});
+}
   }
 
   function burst() {

@@ -64,7 +64,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div id="room" data-theme="ledger" data-code="7953" data-gate="3485">
+<div id="room" data-theme="ledger" data-code="7953" data-gate="3485" data-room="QuietWell2">
 <div class="intro">
 <p>A consultant hired by Ridgeline Poultry filed a report calling the nitrate readings normal variation. The report fits a normal model to the submitted wells with mean 4.0 mg/L and standard deviation 1.5 mg/L, and argues that readings above 10 mg/L are almost impossible. Investigate that claim against the model the report actually used.</p>
 </div>
@@ -125,6 +125,8 @@ ul.task-list li input[type="checkbox"] {
 <!-- /main column -->
 <script>
 (function () {
+  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -200,6 +202,9 @@ ul.task-list li input[type="checkbox"] {
     msg.textContent = 'Case cracked! Your exit code is ' + code + '. Keep it: it opens the next file.';
     room.querySelector('#try').disabled = true;
     burst();
+    if (COUNTER_URL && room.dataset.room) {
+  fetch(COUNTER_URL + '?room=' + encodeURIComponent(room.dataset.room)).catch(() => {});
+}
   }
 
   function burst() {

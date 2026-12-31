@@ -76,7 +76,7 @@ window.Quarto = {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">The Archive 3: The Vanishing Record</h1>
-<p class="subtitle lead">Descriptive Statistics · Level 3 (Advanced)</p>
+<p class="subtitle lead">Descriptive Statistics · Level 3</p>
 </div>
 
 
@@ -93,7 +93,7 @@ window.Quarto = {
 </header>
 
 
-<div id="room" data-theme="archive" data-code="9758" data-gate="1915">
+<div id="room" data-theme="archive" data-code="9758" data-gate="1915" data-room="CrookedAverage3">
 <section id="gate" class="gate-box">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <h2 class="anchored">The Sealed Door</h2>
@@ -172,6 +172,8 @@ Pierce was terminated and arrested that afternoon.
 <!-- /main column -->
 <script>
 (function () {
+  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -247,6 +249,9 @@ Pierce was terminated and arrested that afternoon.
     msg.textContent = 'Case cracked! Your exit code is ' + code + '. Keep it: it opens the next file.';
     room.querySelector('#try').disabled = true;
     burst();
+    if (COUNTER_URL && room.dataset.room) {
+  fetch(COUNTER_URL + '?room=' + encodeURIComponent(room.dataset.room)).catch(() => {});
+}
   }
 
   function burst() {

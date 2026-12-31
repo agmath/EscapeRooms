@@ -64,7 +64,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div id="room" data-theme="precinct" data-code="2865" data-gate="">
+<div id="room" data-theme="precinct" data-code="2865" data-gate="" data-room="StackedOdds1">
 <div class="intro">
 <p>The Gaming Control Board has sent you to the Blackwater Queen riverboat casino. Patrons have complained about the Lucky Seven slots and the Crimson roulette table. Before you can judge any game, you need to understand its odds.</p>
 <p>You meet three people on the floor. <strong>Mara Kessler</strong> runs floor operations and has drawn the historical game logs you’ll be investigating. <strong>Tomas Reyes</strong> works the Crimson roulette wheel, where the streak in question happened. <strong>Devin Hale</strong> oversees the slot machines. Start by understanding the games.</p>
@@ -113,6 +113,8 @@ ul.task-list li input[type="checkbox"] {
 <!-- /main column -->
 <script>
 (function () {
+  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -188,6 +190,9 @@ ul.task-list li input[type="checkbox"] {
     msg.textContent = 'Case cracked! Your exit code is ' + code + '. Keep it: it opens the next file.';
     room.querySelector('#try').disabled = true;
     burst();
+    if (COUNTER_URL && room.dataset.room) {
+  fetch(COUNTER_URL + '?room=' + encodeURIComponent(room.dataset.room)).catch(() => {});
+}
   }
 
   function burst() {

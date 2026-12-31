@@ -64,7 +64,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div id="room" data-theme="board" data-code="4154" data-gate="2865">
+<div id="room" data-theme="board" data-code="4154" data-gate="2865" data-room="StackedOdds2">
 <div class="intro">
 <p>The Lucky Seven slots are advertised to hit a bonus on about 1 in 20 pulls. You receive a sample of 30 pulls from the slot floor. Devin Hale’s log shows a handful of bonuses, and the slots are quiet. Every lock in this room uses the same rule: the answer is the ones digit of the calculated probability, rounded to the nearest whole percent.</p>
 </div>
@@ -125,6 +125,8 @@ ul.task-list li input[type="checkbox"] {
 <!-- /main column -->
 <script>
 (function () {
+  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -200,6 +202,9 @@ ul.task-list li input[type="checkbox"] {
     msg.textContent = 'Case cracked! Your exit code is ' + code + '. Keep it: it opens the next file.';
     room.querySelector('#try').disabled = true;
     burst();
+    if (COUNTER_URL && room.dataset.room) {
+  fetch(COUNTER_URL + '?room=' + encodeURIComponent(room.dataset.room)).catch(() => {});
+}
   }
 
   function burst() {

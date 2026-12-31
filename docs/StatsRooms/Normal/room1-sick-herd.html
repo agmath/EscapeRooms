@@ -64,7 +64,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div id="room" data-theme="field" data-code="3485" data-gate="">
+<div id="room" data-theme="field" data-code="3485" data-gate="" data-room="QuietWell1">
 <div class="intro">
 <p>Dr.&nbsp;Lorna Pike, a local veterinarian, has treated three dairy herds this month for methemoglobinemia, a blood disorder that high-nitrate water can cause in cattle. The worst case is Hal Brody’s herd. His well sits downhill from the Ridgeline Poultry spray field. The county has tested 60 wells, and their readings follow a normal model with mean 4.0 mg/L and standard deviation 2.0 mg/L. The federal drinking-water limit is 10 mg/L. Every lock below uses that model.</p>
 </div>
@@ -112,6 +112,8 @@ ul.task-list li input[type="checkbox"] {
 <!-- /main column -->
 <script>
 (function () {
+  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -187,6 +189,9 @@ ul.task-list li input[type="checkbox"] {
     msg.textContent = 'Case cracked! Your exit code is ' + code + '. Keep it: it opens the next file.';
     room.querySelector('#try').disabled = true;
     burst();
+    if (COUNTER_URL && room.dataset.room) {
+  fetch(COUNTER_URL + '?room=' + encodeURIComponent(room.dataset.room)).catch(() => {});
+}
   }
 
   function burst() {

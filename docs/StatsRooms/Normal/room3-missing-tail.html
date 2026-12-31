@@ -64,7 +64,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div id="room" data-theme="lab" data-code="6318" data-gate="7953">
+<div id="room" data-theme="lab" data-code="6318" data-gate="7953" data-room="QuietWell3">
 <div class="intro">
 <p>Ruth Anand, the contract lab technician, kept the original results. Her file has all 60 wells, with mean 4.0 mg/L and standard deviation 2.0 mg/L. The submitted set has 52 wells, with mean 4.0 mg/L, standard deviation 1.5 mg/L, and an observed 95th percentile of 5.4 mg/L. The eight missing wells are the highest-reading ones. Use the model for each lock as stated in that lock.</p>
 </div>
@@ -125,6 +125,8 @@ ul.task-list li input[type="checkbox"] {
 <!-- /main column -->
 <script>
 (function () {
+  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -200,6 +202,9 @@ ul.task-list li input[type="checkbox"] {
     msg.textContent = 'Case cracked! Your exit code is ' + code + '. Keep it: it opens the next file.';
     room.querySelector('#try').disabled = true;
     burst();
+    if (COUNTER_URL && room.dataset.room) {
+  fetch(COUNTER_URL + '?room=' + encodeURIComponent(room.dataset.room)).catch(() => {});
+}
   }
 
   function burst() {

@@ -8,7 +8,7 @@ format:
     toc: false
 ---
 
-::: {#room data-theme="board" data-code="4154" data-gate="2865"}
+::: {#room data-theme="board" data-code="4154" data-gate="2865" data-room="StackedOdds2"}
 
 ::: {.intro}
 The Lucky Seven slots are advertised to hit a bonus on about 1 in 20 pulls. You receive a sample of 30 pulls from the slot floor. Devin Hale's log shows a handful of bonuses, and the slots are quiet. Every lock in this room uses the same rule: the answer is the ones digit of the calculated probability, rounded to the nearest whole percent.
