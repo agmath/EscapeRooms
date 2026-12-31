@@ -95,4 +95,14 @@
     setTimeout(() => { confetti.innerHTML = ''; }, 6000);
   }
 })();
+
+(function () {
+  const el = document.querySelector('.tally-count');
+  if (!el) return;
+  const room = el.dataset.room;
+  fetch(COUNTER_URL)
+    .then(r => r.json())
+    .then(counts => { el.textContent = '×' + (counts[room] ?? 0); })
+    .catch(err => { el.textContent = '×?'; console.error('Tally fetch failed:', err); });
+})();
 </script>

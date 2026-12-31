@@ -122,6 +122,19 @@ ul.task-list li input[type="checkbox"] {
   
   const room = document.getElementById('room');
   if (!room) return;
+  
+  (function () {
+  const el = document.querySelector('.tally-count');
+  if (!el || !COUNTER_URL) return;
+  const room = el.dataset.room;
+  fetch(COUNTER_URL)
+    .then(r => r.json())
+    .then(counts => { el.textContent = '×' + (counts[room] ?? 0); })
+    .catch(() => { el.textContent = '×?'; });
+})();
+  
+  const room = document.getElementById('room');
+  if (!room) return;
 
   const code = room.dataset.code || '';   // this room's exit code (plain text, no hashing)
   const gate = room.dataset.gate || '';   // previous room's exit code, if this room is gated
