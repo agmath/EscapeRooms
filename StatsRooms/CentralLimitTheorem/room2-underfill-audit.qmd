@@ -10,9 +10,13 @@ format:
 
 ::: {#room data-theme="audit" data-code="7284" data-gate="1372" data-room="ShortWeight2"}
 
-::: {.intro}
-Corvane's own policy allows no more than 2 percent of bottles to be underfilled. The monthly audit draws a random sample of 400 bottles and counts the underfilled ones. Assume the true underfill rate is 2 percent. For a sample proportion p̂, the standard error is the square root of p(1 − p) divided by n. Use the normal approximation for every lock.
-:::
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="ShortWeight2">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
 
 ```{=html}
 <section id="gate" class="gate-box">
@@ -29,6 +33,10 @@ Corvane's own policy allows no more than 2 percent of bottles to be underfilled.
   <p id="gate-msg" aria-live="polite"></p>
 </section>
 ```
+
+::: {.intro}
+Corvane's own policy allows no more than 2 percent of bottles to be underfilled. The monthly audit draws a random sample of 400 bottles and counts the underfilled ones. Assume the true underfill rate is 2 percent. For a sample proportion p̂, the standard error is the square root of p(1 − p) divided by n. Use the normal approximation for every lock.
+:::
 
 ::: {.lock}
 ### Lock 1: Proportion Noise

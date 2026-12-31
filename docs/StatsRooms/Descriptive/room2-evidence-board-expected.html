@@ -94,6 +94,11 @@ window.Quarto = {
 
 
 <div id="room" data-theme="board" data-code="1915" data-gate="5469" data-room="CrookedAverage2">
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="CrookedAverage2">—</span>
+  <span class="tally-label">times</span>
+</div>
 <section id="gate" class="gate-box">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <h2 class="anchored">The Sealed Door</h2>
@@ -160,9 +165,9 @@ window.Quarto = {
 </main>
 <!-- /main column -->
 <script>
-(function () {
   const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
   
+(function () {
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -255,6 +260,16 @@ window.Quarto = {
     }
     setTimeout(() => { confetti.innerHTML = ''; }, 6000);
   }
+})();
+
+(function () {
+  const el = document.querySelector('.tally-count');
+  if (!el) return;
+  const room = el.dataset.room;
+  fetch(COUNTER_URL)
+    .then(r => r.json())
+    .then(counts => { el.textContent = (counts[room] ?? 0); })
+    .catch(err => { el.textContent = '×?'; console.error('Tally fetch failed:', err); });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

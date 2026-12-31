@@ -102,7 +102,7 @@
   const room = el.dataset.room;
   fetch(COUNTER_URL)
     .then(r => r.json())
-    .then(counts => { el.textContent = '×' + (counts[room] ?? 0); })
+    .then(counts => { el.textContent = (counts[room] ?? 0); })
     .catch(err => { el.textContent = '×?'; console.error('Tally fetch failed:', err); });
 })();
 </script>

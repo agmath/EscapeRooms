@@ -10,6 +10,14 @@ format:
 
 ::: {#room data-theme="precinct" data-code="5469" data-gate="" data-room="CrookedAverage1"}
 
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="CrookedAverage1">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
+
 ::: {.intro}
 Harbor Credit Union's audit is tomorrow morning. Dana Reyes, the analyst who flagged strange loan records, has vanished. Her last note on the case board reads only: *"The average is lying."* Start with the basics: the applicant sheet and the loan amounts she left behind.
 :::

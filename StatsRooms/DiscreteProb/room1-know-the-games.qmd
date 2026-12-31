@@ -13,7 +13,7 @@ format:
 ```{=html}
 <div class="tally">
   <span class="tally-label">This room completed</span>
-  <span class="tally-count" data-room="StackedOdds1">×—</span>
+  <span class="tally-count" data-room="StackedOdds1">—</span>
   <span class="tally-label">times</span>
 </div>
 ```

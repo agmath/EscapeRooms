@@ -10,9 +10,13 @@ format:
 
 ::: {#room data-theme="hearing" data-code="7258" data-gate="7284" data-room="ShortWeight3"}
 
-::: {.intro}
-Corvane's QA manager, Brent Tolliver, has defended the line with batch averages pulled from the day shift. Those samples support the claim that the line is on target at 500 mL. The night-shift raw logs, kept by operator Marisol Vega, tell a different story. Use the labeled mean of 500 mL and σ = 6 mL for each lock unless the lock says otherwise.
-:::
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="ShortWeight3">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
 
 ```{=html}
 <section id="gate" class="gate-box">
@@ -29,6 +33,10 @@ Corvane's QA manager, Brent Tolliver, has defended the line with batch averages 
   <p id="gate-msg" aria-live="polite"></p>
 </section>
 ```
+
+::: {.intro}
+Corvane's QA manager, Brent Tolliver, has defended the line with batch averages pulled from the day shift. Those samples support the claim that the line is on target at 500 mL. The night-shift raw logs, kept by operator Marisol Vega, tell a different story. Use the labeled mean of 500 mL and σ = 6 mL for each lock unless the lock says otherwise.
+:::
 
 ::: {.lock}
 ### Lock 1: The Flag Line

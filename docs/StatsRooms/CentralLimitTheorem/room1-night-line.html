@@ -65,6 +65,11 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div id="room" data-theme="bottling" data-code="1372" data-gate="" data-room="ShortWeight1">
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="ShortWeight1">—</span>
+  <span class="tally-label">times</span>
+</div>
 <div class="intro">
 <p>Corvane Beverage Co.&nbsp;labels all bottles coming off of filling Line 3 as containing 500 mL. The company’s QA sheets record the average fill of each batch of 36 bottles from Line 3. Calibration records show that individual fill volumes on this line have a standard deviation of 6 mL. Assume the line is on target, with a true mean of 500 mL, and use the Central Limit Theorem to judge each batch average.</p>
 </div>
@@ -107,9 +112,9 @@ ul.task-list li input[type="checkbox"] {
 </main>
 <!-- /main column -->
 <script>
+    const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+    
 (function () {
-  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
-  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -202,6 +207,16 @@ ul.task-list li input[type="checkbox"] {
     }
     setTimeout(() => { confetti.innerHTML = ''; }, 6000);
   }
+})();
+
+(function () {
+  const el = document.querySelector('.tally-count');
+  if (!el) return;
+  const room = el.dataset.room;
+  fetch(COUNTER_URL)
+    .then(r => r.json())
+    .then(counts => { el.textContent = (counts[room] ?? 0); })
+    .catch(err => { el.textContent = '×?'; console.error('Tally fetch failed:', err); });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

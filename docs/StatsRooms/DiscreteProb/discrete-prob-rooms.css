@@ -22,15 +22,15 @@
 
 .tally-count {
   font-family: 'Permanent Marker', cursive;
-  font-size: 2.2rem;
+  font-size: 2.6rem;
   line-height: 1;
-  padding: 0.25rem 0.7rem 0.3rem;
-  color: #fff;
-  background: var(--accent);
-  border: 3px solid #000;
-  border-radius: 4px;
-  box-shadow: 4px 4px 0 #000;
-  text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.35);
+  color: #d9472b;
+  text-shadow:
+    0 0 2px #ff6a4d,
+    0 0 6px rgba(217, 71, 43, 0.8),
+    0 0 14px rgba(217, 71, 43, 0.5),
+    2px 2px 0 rgba(90, 20, 10, 0.6);
+  transform: rotate(3deg);
 }
 
 /* ---------- Themes ---------- */

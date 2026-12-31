@@ -11,6 +11,14 @@ format:
 ::: {#room data-theme="archive" data-code="9758" data-gate="1915" data-room="CrookedAverage3"}
 
 ```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="CrookedAverage3">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
+
+```{=html}
 <section id="gate" class="gate-box">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <h2>The Sealed Door</h2>

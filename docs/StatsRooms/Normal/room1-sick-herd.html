@@ -65,6 +65,11 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div id="room" data-theme="field" data-code="3485" data-gate="" data-room="QuietWell1">
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="QuietWell1">—</span>
+  <span class="tally-label">times</span>
+</div>
 <div class="intro">
 <p>Dr.&nbsp;Lorna Pike, a local veterinarian, has treated three dairy herds this month for methemoglobinemia, a blood disorder that high-nitrate water can cause in cattle. The worst case is Hal Brody’s herd. His well sits downhill from the Ridgeline Poultry spray field. The county has tested 60 wells, and their readings follow a normal model with mean 4.0 mg/L and standard deviation 2.0 mg/L. The federal drinking-water limit is 10 mg/L. Every lock below uses that model.</p>
 </div>
@@ -111,9 +116,9 @@ ul.task-list li input[type="checkbox"] {
 </main>
 <!-- /main column -->
 <script>
+    const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+    
 (function () {
-  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
-  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -206,6 +211,16 @@ ul.task-list li input[type="checkbox"] {
     }
     setTimeout(() => { confetti.innerHTML = ''; }, 6000);
   }
+})();
+
+(function () {
+  const el = document.querySelector('.tally-count');
+  if (!el) return;
+  const room = el.dataset.room;
+  fetch(COUNTER_URL)
+    .then(r => r.json())
+    .then(counts => { el.textContent = (counts[room] ?? 0); })
+    .catch(err => { el.textContent = '×?'; console.error('Tally fetch failed:', err); });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

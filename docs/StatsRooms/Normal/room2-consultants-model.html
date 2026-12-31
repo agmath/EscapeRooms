@@ -65,8 +65,10 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div id="room" data-theme="ledger" data-code="7953" data-gate="3485" data-room="QuietWell2">
-<div class="intro">
-<p>A consultant hired by Ridgeline Poultry filed a report calling the nitrate readings normal variation. The report fits a normal model to the submitted wells with mean 4.0 mg/L and standard deviation 1.5 mg/L, and argues that readings above 10 mg/L are almost impossible. Investigate that claim against the model the report actually used.</p>
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="QuietWell2">—</span>
+  <span class="tally-label">times</span>
 </div>
 <section id="gate" class="gate-box">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
@@ -81,6 +83,9 @@ ul.task-list li input[type="checkbox"] {
   <button id="gate-btn" type="button">Open the door</button>
   <p id="gate-msg" aria-live="polite"></p>
 </section>
+<div class="intro">
+<p>A consultant hired by Ridgeline Poultry filed a report calling the nitrate readings normal variation. The report fits a normal model to the submitted wells with mean 4.0 mg/L and standard deviation 1.5 mg/L, and argues that readings above 10 mg/L are almost impossible. Investigate that claim against the model the report actually used.</p>
+</div>
 <section id="lock-1-below-two-and-a-half" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-1-below-two-and-a-half">Lock 1: Below Two and a Half</h3>
 <p>Find the probability that a well reads <strong>less than 2.5 mg/L</strong> under the consultant’s model. Round to the nearest whole percent.</p>
@@ -124,9 +129,9 @@ ul.task-list li input[type="checkbox"] {
 </main>
 <!-- /main column -->
 <script>
+    const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+    
 (function () {
-  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
-  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -219,6 +224,16 @@ ul.task-list li input[type="checkbox"] {
     }
     setTimeout(() => { confetti.innerHTML = ''; }, 6000);
   }
+})();
+
+(function () {
+  const el = document.querySelector('.tally-count');
+  if (!el) return;
+  const room = el.dataset.room;
+  fetch(COUNTER_URL)
+    .then(r => r.json())
+    .then(counts => { el.textContent = (counts[room] ?? 0); })
+    .catch(err => { el.textContent = '×?'; console.error('Tally fetch failed:', err); });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

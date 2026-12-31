@@ -10,6 +10,14 @@ format:
 
 ::: {#room data-theme="bottling" data-code="1372" data-gate="" data-room="ShortWeight1"}
 
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="ShortWeight1">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
+
 ::: {.intro}
 Corvane Beverage Co. labels all bottles coming off of filling Line 3 as containing 500 mL. The company's QA sheets record the average fill of each batch of 36 bottles from Line 3. Calibration records show that individual fill volumes on this line have a standard deviation of 6 mL. Assume the line is on target, with a true mean of 500 mL, and use the Central Limit Theorem to judge each batch average.
 :::

@@ -94,6 +94,11 @@ window.Quarto = {
 
 
 <div id="room" data-theme="precinct" data-code="5469" data-gate="" data-room="CrookedAverage1">
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="CrookedAverage1">—</span>
+  <span class="tally-label">times</span>
+</div>
 <div class="intro">
 <p>Harbor Credit Union’s audit is tomorrow morning. Dana Reyes, the analyst who flagged strange loan records, has vanished. Her last note on the case board reads only: <em>“The average is lying.”</em> Start with the basics: the applicant sheet and the loan amounts she left behind.</p>
 </div>
@@ -146,9 +151,9 @@ window.Quarto = {
 </main>
 <!-- /main column -->
 <script>
-(function () {
   const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
   
+(function () {
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -241,6 +246,16 @@ window.Quarto = {
     }
     setTimeout(() => { confetti.innerHTML = ''; }, 6000);
   }
+})();
+
+(function () {
+  const el = document.querySelector('.tally-count');
+  if (!el) return;
+  const room = el.dataset.room;
+  fetch(COUNTER_URL)
+    .then(r => r.json())
+    .then(counts => { el.textContent = (counts[room] ?? 0); })
+    .catch(err => { el.textContent = '×?'; console.error('Tally fetch failed:', err); });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

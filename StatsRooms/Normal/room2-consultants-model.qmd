@@ -10,9 +10,13 @@ format:
 
 ::: {#room data-theme="ledger" data-code="7953" data-gate="3485" data-room="QuietWell2"}
 
-::: {.intro}
-A consultant hired by Ridgeline Poultry filed a report calling the nitrate readings normal variation. The report fits a normal model to the submitted wells with mean 4.0 mg/L and standard deviation 1.5 mg/L, and argues that readings above 10 mg/L are almost impossible. Investigate that claim against the model the report actually used.
-:::
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="QuietWell2">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
 
 ```{=html}
 <section id="gate" class="gate-box">
@@ -29,6 +33,10 @@ A consultant hired by Ridgeline Poultry filed a report calling the nitrate readi
   <p id="gate-msg" aria-live="polite"></p>
 </section>
 ```
+
+::: {.intro}
+A consultant hired by Ridgeline Poultry filed a report calling the nitrate readings normal variation. The report fits a normal model to the submitted wells with mean 4.0 mg/L and standard deviation 1.5 mg/L, and argues that readings above 10 mg/L are almost impossible. Investigate that claim against the model the report actually used.
+:::
 
 ::: {.lock}
 ### Lock 1: Below Two and a Half

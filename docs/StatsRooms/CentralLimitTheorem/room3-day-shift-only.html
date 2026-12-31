@@ -65,8 +65,10 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div id="room" data-theme="hearing" data-code="7258" data-gate="7284" data-room="ShortWeight3">
-<div class="intro">
-<p>Corvane’s QA manager, Brent Tolliver, has defended the line with batch averages pulled from the day shift. Those samples support the claim that the line is on target at 500 mL. The night-shift raw logs, kept by operator Marisol Vega, tell a different story. Use the labeled mean of 500 mL and σ = 6 mL for each lock unless the lock says otherwise.</p>
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="ShortWeight3">—</span>
+  <span class="tally-label">times</span>
 </div>
 <section id="gate" class="gate-box">
   <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
@@ -81,6 +83,9 @@ ul.task-list li input[type="checkbox"] {
   <button id="gate-btn" type="button">Open the door</button>
   <p id="gate-msg" aria-live="polite"></p>
 </section>
+<div class="intro">
+<p>Corvane’s QA manager, Brent Tolliver, has defended the line with batch averages pulled from the day shift. Those samples support the claim that the line is on target at 500 mL. The night-shift raw logs, kept by operator Marisol Vega, tell a different story. Use the labeled mean of 500 mL and σ = 6 mL for each lock unless the lock says otherwise.</p>
+</div>
 <section id="lock-1-the-flag-line" class="level3 lock">
 <h3 class="anchored" data-anchor-id="lock-1-the-flag-line">Lock 1: The Flag Line</h3>
 <p>The inspector flags a batch only if its average falls so low that it would occur <strong>1 percent of the time</strong> on a line at 500 mL. For batches of 36, find that cutoff in mL. Round to the nearest tenth and enter the tenths digit.</p>
@@ -121,9 +126,9 @@ ul.task-list li input[type="checkbox"] {
 </main>
 <!-- /main column -->
 <script>
+    const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
+    
 (function () {
-  const COUNTER_URL = 'https://script.google.com/macros/s/AKfycbxgkrWTcpFDp-pySndtAlDnKDHFcou0YllN9KraU0M_-KCCtddQGDEyjjHsG3fyOWic/exec';
-  
   const room = document.getElementById('room');
   if (!room) return;
 
@@ -216,6 +221,16 @@ ul.task-list li input[type="checkbox"] {
     }
     setTimeout(() => { confetti.innerHTML = ''; }, 6000);
   }
+})();
+
+(function () {
+  const el = document.querySelector('.tally-count');
+  if (!el) return;
+  const room = el.dataset.room;
+  fetch(COUNTER_URL)
+    .then(r => r.json())
+    .then(counts => { el.textContent = (counts[room] ?? 0); })
+    .catch(err => { el.textContent = '×?'; console.error('Tally fetch failed:', err); });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

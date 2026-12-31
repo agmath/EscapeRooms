@@ -1,5 +1,38 @@
 @import url('https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Oswald:wght@400;600&family=Space+Grotesk:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+/* ---------- Completion tally: block graffiti style ---------- */
+.tally {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0.2rem 0 1.4rem;
+  transform: rotate(-2deg);
+}
+
+.tally-label {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent2);
+  text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.45);
+}
+
+.tally-count {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: #d9472b;
+  text-shadow:
+    0 0 2px #ff6a4d,
+    0 0 6px rgba(217, 71, 43, 0.8),
+    0 0 14px rgba(217, 71, 43, 0.5),
+    2px 2px 0 rgba(90, 20, 10, 0.6);
+  transform: rotate(3deg);
+}
+
 /* ---------- Themes ---------- */
 body:has(#room[data-theme="field"]) {
   --bg1: #24331f; --bg2: #0a120a; --accent: #e3c25a; --accent2: #9fd0a0;
