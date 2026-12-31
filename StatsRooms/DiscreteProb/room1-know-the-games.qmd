@@ -10,6 +10,14 @@ format:
 
 ::: {#room data-theme="precinct" data-code="2865" data-gate="" data-room="StackedOdds1"}
 
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="StackedOdds1">×—</span>
+  <span class="tally-label">times</span>
+</div>
+```
+
 ::: {.intro}
 The Gaming Control Board has sent you to the Blackwater Queen riverboat casino. Patrons have complained about the Lucky Seven slots and the Crimson roulette table. Before you can judge any game, you need to understand its odds.
 
