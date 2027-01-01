@@ -149,6 +149,7 @@ body:has(#room[data-theme="index"]) .room-link:nth-of-type(1)::before { content:
 body:has(#room[data-theme="index"]) .room-link:nth-of-type(2)::before { content: "CASE 02"; }
 body:has(#room[data-theme="index"]) .room-link:nth-of-type(3)::before { content: "CASE 03"; }
 body:has(#room[data-theme="index"]) .room-link:nth-of-type(4)::before { content: "CASE 04"; }
+body:has(#room[data-theme="index"]) .room-link:nth-of-type(5)::before { content: "CASE 05"; }
 
 body:has(#room[data-theme="index"]) .room-link:hover,
 body:has(#room[data-theme="index"]) .room-link:focus-visible {

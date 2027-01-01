@@ -1,0 +1,22 @@
+---
+title: "Crumbling Piers"
+subtitle: "Inference for a Proportion: a three-file audit at Halvorsen Ready-Mix"
+format:
+  html:
+    css: single-prop-index.css
+    toc: false
+---
+
+::: {#room data-theme="index" data-code="" data-gate=""}
+
+Halvorsen Ready-Mix's quality-control summary says 90% of the cylindrical concrete piers it supplies pass the 28-day strength spec mandated by the county. That claim has been hard to square with what has happened on site recently. Hairline cracks appeared within months in piers poured for the Mill Street footbridge. When the engineer cored two of them, both came back below spec, and the plant's delivery tickets show those batches were certified as passing. A resident on Mill Street then filed a written complaint, and the county's Building Materials Office has asked you to check the plant's claim.
+
+Your task is to audit Halvorsen Ready-Mix and determine whether its piers pass the strength spec 90% of the time. Work through the files in order. Each file's exit code opens the next.
+
+[File 1: The Small Sample](SinglePropInference/room1-small-audit.html){.room-link data-case="01"}
+
+[File 2: The Audit Plan](SinglePropInference/room2-audit-plan.html){.room-link data-case="02"}
+
+[File 3: The Audit Result](SinglePropInference/room3-audit-result.html){.room-link data-case="03"}
+
+:::

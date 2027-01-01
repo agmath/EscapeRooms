@@ -1,0 +1,98 @@
+---
+title: "Case File 3: The Audit Result"
+subtitle: "Inference for a Proportion · Level 3"
+format:
+  html:
+    css: concrete-rooms.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="curing" data-code="2609" data-gate="3554" data-room="CrumblingPiers3"}
+
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="CrumblingPiers3">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
+
+::: {.intro}
+The follow-up draws 255 new piers at random, the size was fixed in the plan after our recent analysis. Priya's lab finds 39 failures below the strength spec requirement. Halvorsen's contract requires no more than 10% failures. Use the follow-up sample alone for all of the locks below.
+:::
+
+```{=html}
+<section id="gate" class="gate-box">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Sealed Door</h2>
+  <p>This case file is sealed. Enter the exit code you earned in the previous file.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+  </div>
+  <button id="gate-btn" type="button">Open the door</button>
+  <p id="gate-msg" aria-live="polite"></p>
+</section>
+```
+
+::: {.lock}
+### Lock 1: The Test Statistic
+
+Using the standard error under the 10 percent assumption for 255 randomly selected piers, find the z-statistic for 39 failures. Round to the nearest hundredth.
+
+*Lock answer: the digit in the hundredths place in the rounded z-statistic*
+:::
+
+::: {.lock}
+### Lock 2: The p-Value
+
+Using the rounded z-statistic you found in the process of solving Lock 1, calculate the p-value corresponding to the test of whether Halvorsen's concrete piers are failing at a rate exceeding their contractual agreement. Round the result to the nearest ten-thousandth.
+
+*Lock answer: the sum of the digits in the rounded p-value.*
+:::
+
+::: {.lock}
+### Lock 3: The Lower Bound
+
+Build a 95 percent interval for the true failure rate from this follow-up sample alone. Find its lower bound, in percent, rounded to the nearest tenth, and enter the ones digit.
+
+*Lock answer: the ones digit of the rounded lower bound*
+:::
+
+::: {.lock}
+### Lock 4: The Upper Bound
+
+Using the same interval, find the upper bound, in percent, rounded to the nearest tenth, and enter the ones digit.
+
+*Lock answer: the ones digit of the rounded upper bound*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Your final note:** The follow-up rate is about 15%, and its 95 percent interval runs from roughly 10.9% to 19.7%. Even the lower bound sits nearly a full percentage point above the 10% allowed by the contract. The failure rate is not just noise in the small sample. Walt Brennan's retest logs show a concerning pattern at Halvorsen: below-threshold failures were sometimes replaced until a passing cylinder was recorded. Those logs are now sealed as evidence of falsification of records and a broader investigation of Halvorsen Ready-Mix's business practices is being undertaken.
+
+Had our confidence interval covered 10 percent, the honest report would have been "inconclusive," even though the sample failure rates for both the initial small sample and the larger, more appropriate sample were elevated beyond the contracted 10%. Here, the interval does not cover 10 percent, and the sampled piers provide evidence that the contract has been breached.
+
+Exit code **2609** completes the case file.
+:::
+
+:::

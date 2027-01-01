@@ -1,0 +1,80 @@
+---
+title: "Case File 1: The Small Sample"
+subtitle: "Inference for a Proportion · Level 1"
+format:
+  html:
+    css: concrete-rooms.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="formwork" data-code="3725" data-gate="" data-room="CrumblingPiers1"}
+
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="CrumblingPiers1">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
+
+::: {.intro}
+Halvorsen Ready-Mix's contract with the county requires 90% of its cylindrical concrete piers meet the 28-day strength spec, so the claimed failure rate is 10 percent. Walt Brennan's quality-control summary says the plant is meeting that standard. You conduct an audit that draws 100 hardened piers at random from this quarter's pours. Priya Sandoval's lab breaks the cylinders, and 14 piers fail before the required strength threshold. Test whether this is evidence that the failure rate for Halvorsen Ready-Mix exceeds their implied rate.
+:::
+
+::: {.lock}
+### Lock 1: Standard Error
+
+Find the standard error of the sample proportion under assuming the 10% failure rate and 100 randomly chosen piers. Express the standard error in percentage points, round to the nearest percent, if necessary.
+
+*Lock answer: the ones digit of the rounded standard error*
+:::
+
+::: {.lock}
+### Lock 2: The Sample's z-Score
+
+Find the z-score corresponding to this sample's 14% failure rate against the 10% claim, using the standard error from Lock 1. Round to the nearest hundredth.
+
+*Lock answer: the sum of the digits in the rounded z-score*
+:::
+
+::: {.lock}
+### Lock 3: The Sample p-Value
+
+Using the rounded z-score from Lock 2, find the p-value corresponding to this sample of piers and round it to the nearest thousandth.
+
+*Lock answer: the digit in the thousandths place of the calculated p-value*
+:::
+
+::: {.lock}
+### Lock 4: The Critical Count
+
+Find the smallest number of failed piers out of 100 that would be significant at the 5 percent level, using z = 1.645 and the normal approximation. Round to the nearest whole number of piers.
+
+*Lock answer: the ones digit of the smallest significant count*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Your small sample note:** Fourteen failures in 100 piers is 40% higher than the rate agreed to by Halvorsen Ready-Mix. This is hard to dismiss as noise, even though the test did not detect a statistically significant difference. The county cannot act on a result that could plausibly be chance, and Dana Okafor's complaint and Walt's retest records suggest the problem may be bigger than this sample shows. Because the small sample showed a visibly elevated failure rate, the next step is to plan a larger follow-up audit, one that can measure the failure rate more precisely
+
+Exit code **3725** opens the next file.
+:::
+
+:::

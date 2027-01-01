@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Special+Elite&family=Source+Serif+4:wght@400;600&display=swap');
+
+/* Seafood import landing page: a harbor at dusk.
+   Weathered-plank backdrop, a cargo-manifest panel, and crate-stencil
+   file tags. Scoped to the index room. */
+body:has(#room[data-theme="index"]) {
+  --dusk-1: #2f4350;
+  --dusk-2: #172229;
+  --plank: #3a2f25;
+  --manifest: #e4d7b8;
+  --manifest-ink: #2b2620;
+  --stencil: #d9b46a;
+  --buoy: #c8553d;
+  --rope: #a98b5e;
+  --text: #cfd6da;
+  --text-dim: #aab4ba;
+  --rule: rgba(228, 215, 184, 0.14);
+
+  background:
+    repeating-linear-gradient(90deg, rgba(0,0,0,0.08) 0 2px, transparent 2px 64px),
+    linear-gradient(180deg, var(--dusk-1) 0%, var(--dusk-2) 100%) fixed;
+  color: var(--text-dim);
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 1.06rem;
+  line-height: 1.65;
+  min-height: 100vh;
+}
+
+/* Water shimmer along the bottom edge, very subtle */
+body:has(#room[data-theme="index"])::before {
+  content: "";
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  height: 30vh;
+  pointer-events: none;
+  z-index: 0;
+  background: repeating-linear-gradient(0deg, rgba(120,170,190,0.05) 0 2px, transparent 2px 10px);
+}
+
+/* Cargo manifest: the main panel */
+#room {
+  position: relative;
+  z-index: 1;
+  max-width: 50rem;
+  margin: 2.4rem auto;
+  padding: 0 2.4rem 2.4rem;
+  background:
+    repeating-linear-gradient(180deg, transparent 0 31px, rgba(43,38,32,0.09) 31px 32px),
+    linear-gradient(180deg, #ebe0c6, var(--manifest));
+  color: var(--manifest-ink);
+  border: 1px solid #8c7b5c;
+  border-radius: 2px;
+  box-shadow: 0 14px 34px rgba(0,0,0,0.45);
+  overflow: hidden;
+}
+
+/* Header strip stamped like a port manifest */
+#room::before {
+  content: "PORT OF ENTRY · CARGO MANIFEST · BRIGHTWATER SEAFOOD IMPORTS";
+  display: block;
+  margin: 0 -2.4rem 1.6rem;
+  padding: 0.6rem 2.4rem;
+  background: var(--plank);
+  border-bottom: 3px solid var(--buoy);
+  font-family: 'Special Elite', monospace;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  color: var(--stencil);
+}
+
+/* Red inspection stamp in the corner */
+#room::after {
+  content: "INSPECTED";
+  position: absolute;
+  top: 3.9rem;
+  right: 1.6rem;
+  font-family: 'Special Elite', monospace;
+  font-size: 1rem;
+  letter-spacing: 0.16em;
+  color: var(--buoy);
+  border: 3px solid var(--buoy);
+  padding: 0.15rem 0.6rem;
+  transform: rotate(-8deg);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+body:has(#room[data-theme="index"]) .quarto-title-block {
+  background: none;
+  border: none;
+  margin-bottom: 1.2rem;
+}
+
+body:has(#room[data-theme="index"]) .quarto-title-block .title {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: 2.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--manifest-ink);
+  line-height: 1.05;
+}
+
+body:has(#room[data-theme="index"]) .quarto-title-block .subtitle {
+  font-family: 'Special Elite', monospace;
+  font-size: 0.92rem;
+  color: var(--buoy);
+  margin-top: 0.4rem;
+}
+
+body:has(#room[data-theme="index"]) h2,
+body:has(#room[data-theme="index"]) h3 {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--manifest-ink);
+}
+
+body:has(#room[data-theme="index"]) a {
+  color: var(--buoy);
+}
+
+/* Crate-stencil file tags, one per file */
+body:has(#room[data-theme="index"]) .room-link {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 0.9rem 0;
+  padding: 0.75rem 1.1rem 0.75rem 0.8rem;
+  background: #f3ead6;
+  border: 2px dashed #8c7b5c;
+  border-radius: 3px;
+  color: var(--manifest-ink);
+  text-decoration: none;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.15rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+/* Crate number, stenciled in a dark box */
+body:has(#room[data-theme="index"]) .room-link::before {
+  content: attr(data-case);
+  flex: none;
+  min-width: 2.6rem;
+  padding: 0.25rem 0.4rem;
+  text-align: center;
+  background: var(--plank);
+  color: var(--stencil);
+  font-family: 'Special Elite', monospace;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  border-radius: 2px;
+}
+
+body:has(#room[data-theme="index"]) .room-link:hover,
+body:has(#room[data-theme="index"]) .room-link:focus-visible {
+  transform: translateX(6px);
+  background: #fbf4e2;
+  border-style: solid;
+  border-color: var(--buoy);
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:has(#room[data-theme="index"]) .room-link { transition: none; }
+}

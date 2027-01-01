@@ -1,0 +1,96 @@
+---
+title: "Case File 2: The Audit Plan"
+subtitle: "Inference for a Proportion · Level 2"
+format:
+  html:
+    css: concrete-rooms.css
+    include-after-body: escape-room.html
+    toc: false
+---
+
+::: {#room data-theme="rebar" data-code="3554" data-gate="3725" data-room="CrumblingPiers2"}
+
+```{=html}
+<div class="tally">
+  <span class="tally-label">This room completed</span>
+  <span class="tally-count" data-room="CrumblingPiers2">—</span>
+  <span class="tally-label">times</span>
+</div>
+```
+
+::: {.intro}
+The follow-up's purpose is precision, not a significance test. The county wants to estimate the plant's true failure rate to within plus or minus 5 percentage points, at 95 percent confidence. You decide that the small audit's 14 percent is too uncertain to use as an estimate for the true population proportion of concrete piers failing the strength requirement. You decide to use the upper limit of a confidence interval constructed using that small audit data as a more conservative estimate. From there, you'll determine how many piers your new investigation should randomly test.
+:::
+
+```{=html}
+<section id="gate" class="gate-box">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Sealed Door</h2>
+  <p>This case file is sealed. Enter the exit code you earned in the previous file.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+  </div>
+  <button id="gate-btn" type="button">Open the door</button>
+  <p id="gate-msg" aria-live="polite"></p>
+</section>
+```
+
+::: {.lock}
+### Lock 1: The Confidence Value
+
+Find the upper bound for a 95% confidence interval using the 14% failure rate from a sample of 100 randomly chosen piers. Be sure to use the 14% in your estimate for the standard error, as we're no longer assuming the 10% rate is reflective of Halvorsen's failure rate. Round your result to the nearest percent.
+
+*Lock answer: the sum of the digits in the rounded upper bound failure percent*
+:::
+
+::: {.lock}
+### Lock 2: The Follow-Up Size
+
+Using the rounded upper bound from Lock 1 as the failure percentage estimate, find the minimum required sample size for estimating the true failure rate within a margin of error of 5 percentage points, at 95% confidence. Round appropriately.
+
+*Lock answer: the ones digit of the required sample size*
+:::
+
+::: {.lock}
+### Lock 3: A More Conservative Size
+
+Find the sample size the same margin would require if you planned with the most conservative value, 50 percent. Round appropriately.
+
+*Lock answer: the ones digit of the rounded conservative sample size*
+:::
+
+::: {.lock}
+### Lock 4: The Savings
+
+How many concrete piers did you not need to test by using the upper bound of the 95% confidence interval to estimate the required sample size instead of the most conservative 50% estimate?
+
+*Lock answer: the sum of the digits in the difference*
+:::
+
+```{=html}
+<section id="vault" class="vault">
+  <div class="deco" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <h2>The Vault</h2>
+  <p>Enter your four lock answers, in order.</p>
+  <div class="digits">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 1 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 2 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 3 answer">
+    <input class="digit-input" type="text" inputmode="numeric" maxlength="1" aria-label="Lock 4 answer">
+  </div>
+  <button id="try" type="button">Try the vault</button>
+  <p id="msg" aria-live="polite"></p>
+  <div id="confetti" aria-hidden="true"></div>
+</section>
+```
+
+::: {.reveal}
+**Your audit note:** The planning sample size we calculated is fixed before any new piers are tested. Calculating the sample size using the small study's point estimate would have told us to test only 186 piers, which may be too few to pin down a slightly elevated failure rate. Priya's crew has been directed to conduct strength tests on 255 randomly chosen cylinders from across each day's pours, not just conveniently from the top of each delivery truck. 
+
+Exit code **3554** opens the final file.
+:::
+
+:::
