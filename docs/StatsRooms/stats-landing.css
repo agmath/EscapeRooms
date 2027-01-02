@@ -69,7 +69,7 @@ body:has(#room[data-theme="index"])::before {
 #room::after {
   content: "CONFIDENTIAL";
   position: absolute;
-  top: 3.6rem;
+  top: 2.5rem;
   right: 1.6rem;
   font-family: 'IBM Plex Mono', monospace;
   font-weight: 600;

@@ -15,7 +15,6 @@ I'm constructing *escape room* activities for several of my courses. These are d
 Choose your course:
 
 [MAT142: PreCaclulus with Limits](PreCalcRooms/PreCalcIndex.html){.room-link}
-
 [MAT240/241: Introductory Statistics](StatsRooms/StatsIndex.html){.room-link}
 
 :::
